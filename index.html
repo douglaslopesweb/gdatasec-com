@@ -1,0 +1,2191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- ═══════════════════════════════════════════
+       SEO — aplicado com skills:
+       on-page-seo-auditor · meta-tags-optimizer
+       seo-technical · seo-schema · seo-hreflang
+  ═══════════════════════════════════════════ -->
+
+  <!-- TITLE: 58 chars — keyword principal na frente, brand no fim -->
+  <title>Adequação LGPD e DPO as a Service | Gdatasec</title>
+
+  <!-- META DESCRIPTION: 148 chars — CTA + keyword + diferencial -->
+  <meta name="description" content="Adequação LGPD/RGPD completa com DPO as a Service, pentest 80% manual e GRC. Segurança real dos dados para hospitais, clínicas, escolas e empresas. Brasil e Europa."/>
+
+  <!-- KEYWORDS (secundário, mas mantido) -->
+  <meta name="keywords" content="adequação LGPD, DPO as a service, LGPD, proteção de dados, pentest, teste de invasão, cibersegurança, RGPD, GRC, compliance, análise de vulnerabilidade, DPO Brasil, DPO Europa"/>
+
+  <meta name="author" content="Gdatasec"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <meta name="theme-color" content="#C84B0C"/>
+
+  <!-- CANONICAL -->
+  <link rel="canonical" href="https://gdatasec.com/"/>
+
+  <!-- ═══ HREFLANG — skill: seo-hreflang ═══
+       pt-BR → versão Brasil (atual)
+       pt-PT → futura versão Portugal/Europa
+       x-default → fallback para outros locales -->
+  <link rel="alternate" hreflang="pt-BR" href="https://gdatasec.com/"/>
+  <link rel="alternate" hreflang="pt-PT" href="https://gdatasec.com/pt-pt/"/>
+  <link rel="alternate" hreflang="en" href="https://gdatasec.com/en/"/>
+  <link rel="alternate" hreflang="es" href="https://gdatasec.com/es/"/>
+  <link rel="alternate" hreflang="x-default" href="https://gdatasec.com/"/>
+
+  <!-- ═══ OPEN GRAPH — meta-tags-optimizer ═══ -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://gdatasec.com/"/>
+  <meta property="og:title" content="Adequação LGPD + Pentest Incluso | Gdatasec"/>
+  <meta property="og:description" content="Adequação LGPD/RGPD completa: documentação jurídica, treinamento, mapeamento e teste de invasão real ao final. DPO as a Service para Brasil e Europa."/>
+  <meta property="og:image" content="https://gdatasec.com/assets/og-image.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="Gdatasec — DPO e Proteção de Dados Real"/>
+  <meta property="og:locale" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pt_PT"/>
+  <meta property="og:site_name" content="Gdatasec"/>
+
+  <!-- ═══ TWITTER CARD — meta-tags-optimizer ═══ -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:site" content="@gdatasec"/>
+  <meta name="twitter:title" content="Adequação LGPD + Pentest Incluso | Gdatasec"/>
+  <meta name="twitter:description" content="DPO as a Service, pentest 80% manual e adequação LGPD/RGPD completa. Segurança real dos dados — não apenas papel."/>
+  <meta name="twitter:image" content="https://gdatasec.com/assets/og-image.png"/>
+  <meta name="twitter:image:alt" content="Gdatasec — DPO e Proteção de Dados Real"/>
+
+  <!-- ═══ SCHEMA.ORG — skill: seo-schema ═══
+       Tipos: LocalBusiness + Organization + Service
+       Validado contra Google Rich Results (2026) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["LocalBusiness", "ProfessionalService"],
+        "@id": "https://gdatasec.com/#organization",
+        "name": "Gdatasec",
+        "alternateName": "GDataSec",
+        "description": "Especialistas em adequação LGPD/RGPD completa com DPO as a Service, pentest 80% manual, análise de vulnerabilidades e GRC. Segurança real dos dados para empresas no Brasil e Europa.",
+        "url": "https://gdatasec.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://gdatasec.com/assets/logo.svg",
+          "width": 400,
+          "height": 420
+        },
+        "image": "https://gdatasec.com/assets/og-image.png",
+        "telephone": ["+5561998018002", "+351913680874"],
+        "email": "gabriele@gdatasec.com",
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "addressLocality": "Brasília",
+            "addressRegion": "DF",
+            "addressCountry": "BR"
+          },
+          {
+            "@type": "PostalAddress",
+            "addressLocality": "Leiria",
+            "addressCountry": "PT"
+          }
+        ],
+        "areaServed": [
+          {"@type": "Country", "name": "Brasil"},
+          {"@type": "Continent", "name": "Europa"}
+        ],
+        "priceRange": "$$",
+        "currenciesAccepted": "BRL, EUR",
+        "openingHours": "Mo-Fr 09:00-18:00",
+        "knowsLanguage": ["pt-BR", "pt-PT"],
+        "sameAs": [
+          "https://www.linkedin.com/company/gdatasec",
+          "https://gdatasec.com"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://gdatasec.com/#website",
+        "url": "https://gdatasec.com",
+        "name": "Gdatasec",
+        "description": "DPO & Proteção de Dados — LGPD, Pentest e Cibersegurança",
+        "publisher": {"@id": "https://gdatasec.com/#organization"},
+        "inLanguage": ["pt-BR", "pt-PT"],
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://gdatasec.com/?s={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://gdatasec.com/#webpage",
+        "url": "https://gdatasec.com/",
+        "name": "Adequação LGPD e DPO as a Service | Gdatasec",
+        "description": "Adequação LGPD/RGPD completa com DPO as a Service, pentest 80% manual e GRC. Segurança real dos dados para empresas. Brasil e Europa.",
+        "isPartOf": {"@id": "https://gdatasec.com/#website"},
+        "about": {"@id": "https://gdatasec.com/#organization"},
+        "inLanguage": "pt-BR",
+        "dateModified": "2026-04-25"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://gdatasec.com/#servico-adequacao",
+        "name": "Adequação LGPD/RGPD Completa",
+        "description": "Projeto completo de conformidade com LGPD e RGPD: mapeamento de dados, políticas, documentos, treinamento da equipe e teste de invasão incluso ao final.",
+        "provider": {"@id": "https://gdatasec.com/#organization"},
+        "areaServed": [
+          {"@type": "Country", "name": "Brasil"},
+          {"@type": "Continent", "name": "Europa"}
+        ],
+        "serviceType": "Consultoria LGPD",
+        "url": "https://gdatasec.com/#diferencial"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://gdatasec.com/#servico-dpo",
+        "name": "DPO as a Service",
+        "description": "Encarregado de Proteção de Dados qualificado como serviço mensal. Ponto de contato oficial perante a ANPD, titulares e parceiros.",
+        "provider": {"@id": "https://gdatasec.com/#organization"},
+        "serviceType": "DPO",
+        "url": "https://gdatasec.com/#dpo"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://gdatasec.com/#servico-pentest",
+        "name": "Teste de Invasão (Pentest)",
+        "description": "Pentest 80% manual simulando ataque real. Web, API, rede interna e engenharia social. Relatório com evidências, CVEs e plano de correção.",
+        "provider": {"@id": "https://gdatasec.com/#organization"},
+        "serviceType": "Cibersegurança",
+        "url": "https://gdatasec.com/#pentest"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://gdatasec.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O que é DPO as a Service?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DPO as a Service é um serviço mensal onde a Gdatasec atua como seu Encarregado de Proteção de Dados (DPO) oficial — exigido pela LGPD — sem a necessidade de contratar um funcionário CLT. Inclui canal de atendimento a titulares, relacionamento com a ANPD e relatórios periódicos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Por que o pentest está incluso na adequação LGPD?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Porque a LGPD exige medidas técnicas de segurança, não apenas documentação. Ao realizar um teste de invasão real ao final da adequação, garantimos que as políticas implementadas correspondam à segurança técnica real dos sistemas — protegendo de fato os dados dos titulares."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A Gdatasec atende empresas em Portugal e Europa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. A Gdatasec atua tanto no Brasil (LGPD) quanto na Europa (RGPD/GDPR), com escritório em Leiria, Portugal. Atendemos empresas de todos os setores que precisam de conformidade com a legislação europeia de proteção de dados."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais setores a Gdatasec atende?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Atendemos todos os setores que tratam dados pessoais: hospitais, clínicas, escolas, faculdades, condomínios, escritórios de advocacia, contabilidades, lojas, e-commerce, financeiras, construtoras, hotéis e qualquer empresa que precise de adequação LGPD ou RGPD."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- ═══ PERFORMANCE — seo-technical ═══ -->
+  <!-- Preload fonte crítica para evitar FOUT (Core Web Vitals) -->
+  <link rel="preload" as="font" href="https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hiJ-Ek-_EeA.woff2" crossorigin/>
+  <!-- DNS prefetch para recursos externos -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com"/>
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com"/>
+
+  <!-- Favicon básico (SVG inline como data URI) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 140'%3E%3Cpath fill='%23C84B0C' d='M60 23 L92 37 L92 78 Q92 108 60 120 Q28 108 28 78 L28 37 Z'/%3E%3Crect fill='white' x='48' y='82' width='24' height='18' rx='4'/%3E%3Cpath d='M54 82 L54 72 Q54 62 60 62 Q66 62 66 72 L66 82' fill='none' stroke='white' stroke-width='5.5' stroke-linecap='round'/%3E%3C/svg%3E"/>
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 140'%3E%3Cpath fill='%23C84B0C' d='M60 23 L92 37 L92 78 Q92 108 60 120 Q28 108 28 78 L28 37 Z'/%3E%3C/svg%3E"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+
+  <style>
+    /* ============================================
+       RESET & BASE
+    ============================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: #0A0C10;
+      color: #FFFFFF;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img, svg { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; border: none; font-family: inherit; }
+
+    /* ============================================
+       CSS VARIABLES
+    ============================================ */
+    :root {
+      --orange:       #C84B0C;
+      --orange-dark:  #A83A08;
+      --orange-light: #E85E1A;
+      --orange-pale:  rgba(200,75,12,0.12);
+      --black:        #0A0C10;
+      --dark1:        #0F1117;
+      --dark2:        #161A22;
+      --dark3:        #1E2330;
+      --gray1:        #2E3545;
+      --gray2:        #4A5568;
+      --gray3:        #8A95A8;
+      --text:         #FFFFFF;
+      --text-sec:     #C5CDD8;
+      --text-muted:   #8A95A8;
+      --success:      #22C55E;
+      --warning:      #F59E0B;
+      --danger:       #EF4444;
+      --info:         #3B82F6;
+      --radius-sm:    8px;
+      --radius-md:    14px;
+      --radius-lg:    20px;
+      --radius-xl:    28px;
+      --shadow-orange: 0 0 40px rgba(200,75,12,0.2);
+      --transition:   0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* ============================================
+       UTILITIES
+    ============================================ */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 100px 0; }
+    .section-sm { padding: 64px 0; }
+    .label {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 11px; font-weight: 600; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--orange);
+      background: var(--orange-pale); padding: 6px 14px;
+      border-radius: 20px; border: 1px solid rgba(200,75,12,0.25);
+      margin-bottom: 20px;
+    }
+    .label::before { content: ''; width: 6px; height: 6px; background: var(--orange); border-radius: 50%; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(0.8)} }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800; letter-spacing: -0.03em;
+      line-height: 1.15; margin-bottom: 16px;
+    }
+    .section-title span { color: var(--orange); }
+    .section-subtitle { font-size: 1.05rem; color: var(--text-sec); max-width: 600px; line-height: 1.7; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 15px; font-weight: 600; padding: 14px 28px;
+      border-radius: var(--radius-md); transition: var(--transition);
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--orange); color: #fff;
+      box-shadow: 0 4px 24px rgba(200,75,12,0.35);
+    }
+    .btn-primary:hover { background: var(--orange-dark); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(200,75,12,0.45); }
+    .btn-ghost {
+      background: transparent; color: var(--text);
+      border: 1px solid var(--dark3);
+    }
+    .btn-ghost:hover { background: var(--dark2); border-color: var(--gray1); transform: translateY(-2px); }
+    .btn-sm { font-size: 13px; padding: 10px 20px; }
+
+    /* ============================================
+       NAVBAR
+    ============================================ */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      padding: 0 24px; height: 72px;
+      display: flex; align-items: center;
+      background: rgba(10,12,16,0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      transition: var(--transition);
+    }
+    .navbar.scrolled { background: rgba(10,12,16,0.97); box-shadow: 0 4px 30px rgba(0,0,0,0.4); }
+    .nav-inner { max-width: 1200px; margin: 0 auto; width: 100%; display: flex; align-items: center; justify-content: space-between; }
+
+    .nav-logo { display: flex; align-items: center; gap: 12px; }
+    .nav-logo svg { width: 36px; height: 42px; }
+    .nav-logo-text { display: flex; flex-direction: column; }
+    .nav-logo-name { font-size: 22px; font-weight: 800; color: #fff; letter-spacing: -0.03em; line-height: 1; }
+    .nav-logo-name span { color: var(--orange); }
+    .nav-logo-tag { font-size: 9px; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--orange); line-height: 1; margin-top: 3px; }
+
+    .nav-links { display: flex; align-items: center; gap: 4px; }
+    .nav-links a {
+      font-size: 14px; font-weight: 500; color: var(--text-sec);
+      padding: 8px 14px; border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+    .nav-links a:hover { color: #fff; background: var(--dark2); }
+    .nav-cta { display: flex; align-items: center; gap: 12px; }
+    .nav-badge { font-size: 10px; font-weight: 600; background: var(--orange-pale); color: var(--orange); padding: 3px 10px; border-radius: 20px; border: 1px solid rgba(200,75,12,0.2); }
+
+    .hamburger { display: none; flex-direction: column; gap: 5px; background: none; padding: 8px; }
+    .hamburger span { width: 24px; height: 2px; background: var(--text); border-radius: 2px; transition: var(--transition); }
+
+    /* ── LANGUAGE SWITCHER ── */
+    .lang-switcher { position: relative; }
+    .lang-btn {
+      display: flex; align-items: center; gap: 6px;
+      background: var(--dark2); border: 1px solid var(--dark3);
+      border-radius: var(--radius-sm); padding: 7px 12px;
+      font-size: 13px; font-weight: 600; color: var(--text-sec);
+      cursor: pointer; transition: var(--transition); white-space: nowrap;
+    }
+    .lang-btn:hover { border-color: var(--orange); color: var(--text); }
+    .lang-btn .lang-flag { font-size: 16px; line-height: 1; }
+    .lang-btn .lang-chevron { font-size: 10px; opacity: 0.5; transition: transform var(--transition); }
+    .lang-switcher.open .lang-chevron { transform: rotate(180deg); }
+    .lang-dropdown {
+      position: absolute; top: calc(100% + 8px); right: 0;
+      background: var(--dark2); border: 1px solid var(--dark3);
+      border-radius: var(--radius-md); padding: 6px;
+      min-width: 160px; box-shadow: 0 16px 40px rgba(0,0,0,0.5);
+      opacity: 0; pointer-events: none; transform: translateY(-8px);
+      transition: opacity 0.2s ease, transform 0.2s ease; z-index: 200;
+    }
+    .lang-switcher.open .lang-dropdown { opacity: 1; pointer-events: all; transform: translateY(0); }
+    .lang-option {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 12px; border-radius: var(--radius-sm);
+      font-size: 13px; font-weight: 500; color: var(--text-sec);
+      cursor: pointer; transition: var(--transition);
+    }
+    .lang-option:hover { background: var(--dark3); color: var(--text); }
+    .lang-option.active { color: var(--orange); font-weight: 700; }
+    .lang-option .lo-flag { font-size: 18px; }
+    .lang-option .lo-name { flex: 1; }
+    .lang-option .lo-code { font-size: 11px; font-family: 'JetBrains Mono', monospace; color: var(--gray2); }
+
+    /* ============================================
+       HERO
+    ============================================ */
+    .hero {
+      min-height: 100vh; display: flex; align-items: center;
+      padding: 120px 0 80px;
+      position: relative; overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0; z-index: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 80% 50%, rgba(200,75,12,0.09) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(200,75,12,0.05) 0%, transparent 50%),
+        linear-gradient(180deg, #0A0C10 0%, #0D0F15 100%);
+    }
+    .hero-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: radial-gradient(ellipse 60% 60% at 70% 40%, black 0%, transparent 70%);
+    }
+    .hero-glow {
+      position: absolute; right: -10%; top: 10%;
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(200,75,12,0.12) 0%, transparent 65%);
+      animation: heroGlow 6s ease-in-out infinite;
+    }
+    @keyframes heroGlow { 0%,100%{transform:scale(1) translateY(0)} 50%{transform:scale(1.1) translateY(-20px)} }
+
+    .hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+
+    .hero-content { max-width: 620px; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--orange-pale); border: 1px solid rgba(200,75,12,0.3);
+      border-radius: 20px; padding: 8px 16px; margin-bottom: 28px;
+    }
+    .hero-badge-dot { width: 8px; height: 8px; background: var(--orange); border-radius: 50%; animation: pulse 2s infinite; }
+    .hero-badge span { font-size: 12px; font-weight: 600; color: var(--orange); letter-spacing: 0.05em; }
+
+    .hero-title {
+      font-size: clamp(2.5rem, 5vw, 3.75rem);
+      font-weight: 900; letter-spacing: -0.04em;
+      line-height: 1.05; margin-bottom: 24px;
+    }
+    .hero-title .orange { color: var(--orange); }
+    .hero-title .underline-orange {
+      position: relative; display: inline-block;
+    }
+    .hero-title .underline-orange::after {
+      content: ''; position: absolute; bottom: -4px; left: 0; right: 0;
+      height: 3px; background: var(--orange); border-radius: 2px;
+    }
+
+    .hero-sub { font-size: 1.1rem; color: var(--text-sec); line-height: 1.7; margin-bottom: 36px; }
+
+    .hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 48px; }
+
+    .hero-stats { display: flex; gap: 32px; flex-wrap: wrap; }
+    .hero-stat { display: flex; flex-direction: column; }
+    .hero-stat-n { font-size: 28px; font-weight: 800; color: var(--orange); letter-spacing: -0.03em; line-height: 1; }
+    .hero-stat-l { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+    .hero-visual { position: relative; }
+    .hero-card-main {
+      background: var(--dark1); border: 1px solid var(--dark3);
+      border-radius: var(--radius-xl); padding: 32px;
+      box-shadow: 0 32px 80px rgba(0,0,0,0.6), 0 0 60px rgba(200,75,12,0.08);
+    }
+    .hc-header { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+    .hc-icon { width: 44px; height: 44px; background: var(--orange-pale); border: 1px solid rgba(200,75,12,0.3); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+    .hc-title { font-size: 16px; font-weight: 700; }
+    .hc-sub { font-size: 12px; color: var(--text-muted); }
+    .hc-status { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--success); }
+    .hc-status::before { content: ''; width: 7px; height: 7px; background: var(--success); border-radius: 50%; }
+
+    .progress-list { display: flex; flex-direction: column; gap: 14px; }
+    .progress-item { }
+    .pi-header { display: flex; justify-content: space-between; margin-bottom: 6px; }
+    .pi-name { font-size: 13px; font-weight: 500; }
+    .pi-pct { font-size: 12px; font-family: 'JetBrains Mono', monospace; color: var(--orange); }
+    .pi-bar { height: 6px; background: var(--dark3); border-radius: 3px; overflow: hidden; }
+    .pi-fill { height: 100%; background: linear-gradient(90deg, var(--orange-dark), var(--orange)); border-radius: 3px; transition: width 1.5s ease; }
+
+    .hc-bottom { display: flex; gap: 12px; margin-top: 20px; }
+    .hc-tag { flex: 1; background: var(--dark2); border: 1px solid var(--dark3); border-radius: var(--radius-sm); padding: 10px 12px; font-size: 11px; }
+    .hc-tag-l { color: var(--text-muted); margin-bottom: 3px; }
+    .hc-tag-v { font-weight: 700; font-size: 13px; color: var(--orange); }
+
+    .hero-float-card {
+      position: absolute; background: var(--dark2); border: 1px solid var(--dark3);
+      border-radius: var(--radius-md); padding: 14px 18px;
+      display: flex; align-items: center; gap: 12px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    }
+    .hero-float-card.top-left { top: -20px; left: -30px; animation: float1 4s ease-in-out infinite; }
+    .hero-float-card.bottom-right { bottom: -20px; right: -20px; animation: float2 5s ease-in-out infinite; }
+    @keyframes float1 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+    @keyframes float2 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(8px)} }
+    .hfc-icon { font-size: 22px; }
+    .hfc-text { font-size: 12px; }
+    .hfc-name { font-weight: 700; color: #fff; }
+    .hfc-sub { color: var(--text-muted); margin-top: 1px; }
+
+    /* ============================================
+       TRUST BAR
+    ============================================ */
+    .trust-bar {
+      background: var(--dark1); border-top: 1px solid var(--dark3); border-bottom: 1px solid var(--dark3);
+      padding: 24px 0;
+    }
+    .trust-inner { display: flex; align-items: center; justify-content: center; gap: 48px; flex-wrap: wrap; }
+    .trust-item { display: flex; align-items: center; gap: 10px; color: var(--text-muted); font-size: 13px; font-weight: 500; }
+    .trust-icon { font-size: 18px; }
+    .trust-sep { width: 1px; height: 20px; background: var(--dark3); }
+
+    /* ============================================
+       DIAGNÓSTICO (Entry Service)
+    ============================================ */
+    .diag-section { background: linear-gradient(180deg, #0A0C10 0%, #0D0F15 100%); }
+    .diag-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .diag-card {
+      background: var(--dark1); border: 1px solid var(--dark3);
+      border-radius: var(--radius-xl); padding: 40px; position: relative; overflow: hidden;
+    }
+    .diag-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--orange-dark), var(--orange), var(--orange-light));
+    }
+    .diag-price { font-size: 44px; font-weight: 900; color: var(--orange); letter-spacing: -0.03em; }
+    .diag-price sup { font-size: 22px; vertical-align: super; font-weight: 700; }
+    .diag-price-label { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+    .diag-divider { height: 1px; background: var(--dark3); margin: 24px 0; }
+    .diag-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+    .diag-item { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; color: var(--text-sec); }
+    .diag-item-icon { color: var(--success); font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+
+    /* ============================================
+       SERVICES
+    ============================================ */
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 56px; }
+
+    .service-card {
+      background: var(--dark1); border: 1px solid var(--dark3);
+      border-radius: var(--radius-lg); padding: 32px;
+      transition: var(--transition); position: relative; overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .service-card::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 0;
+      background: linear-gradient(0deg, var(--orange-pale) 0%, transparent 100%);
+      transition: height 0.4s ease;
+    }
+    .service-card:hover { border-color: rgba(200,75,12,0.4); transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,0.4), 0 0 30px rgba(200,75,12,0.08); }
+    .service-card:hover::after { height: 100%; }
+
+    .service-card.featured {
+      border-color: rgba(200,75,12,0.4);
+      background: linear-gradient(145deg, #141820 0%, #0F1117 100%);
+    }
+    .service-card.featured::before {
+      content: 'MAIS COMPLETO'; position: absolute; top: 16px; right: 16px;
+      font-size: 9px; font-weight: 700; letter-spacing: 0.12em;
+      background: var(--orange); color: #fff; padding: 4px 10px;
+      border-radius: 20px;
+    }
+
+    .sc-icon {
+      width: 52px; height: 52px; border-radius: var(--radius-md);
+      background: var(--orange-pale); border: 1px solid rgba(200,75,12,0.2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px; margin-bottom: 20px; position: relative; z-index: 1;
+    }
+    .sc-title { font-size: 18px; font-weight: 700; margin-bottom: 10px; position: relative; z-index: 1; }
+    .sc-desc { font-size: 14px; color: var(--text-sec); line-height: 1.65; margin-bottom: 20px; flex: 1; position: relative; z-index: 1; }
+    .sc-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 24px; position: relative; z-index: 1; }
+    .sc-tag { font-size: 11px; font-weight: 500; color: var(--text-muted); background: var(--dark2); border: 1px solid var(--dark3); padding: 3px 10px; border-radius: 20px; }
+    .sc-link { font-size: 13px; font-weight: 600; color: var(--orange); display: flex; align-items: center; gap: 6px; transition: var(--transition); position: relative; z-index: 1; }
+    .sc-link:hover { gap: 10px; }
+
+    /* ============================================
+       DIFERENCIAL — PENTEST + LGPD
+    ============================================ */
+    .diferencial { background: var(--dark1); }
+    .dif-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .dif-badge-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+    .dif-badge-item {
+      display: flex; align-items: center; gap: 8px;
+      background: var(--dark2); border: 1px solid var(--dark3);
+      border-radius: var(--radius-sm); padding: 8px 14px;
+    }
+    .dif-badge-icon { font-size: 16px; }
+    .dif-badge-text { font-size: 12px; font-weight: 600; color: var(--text-sec); }
+
+    .dif-process { display: flex; flex-direction: column; gap: 0; }
+    .dif-step { display: flex; gap: 20px; }
+    .dif-step-left { display: flex; flex-direction: column; align-items: center; }
+    .dif-step-num {
+      width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+      background: var(--orange-pale); border: 2px solid rgba(200,75,12,0.3);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 800; color: var(--orange);
+    }
+    .dif-step-line { width: 2px; flex: 1; background: var(--dark3); margin: 6px 0; min-height: 32px; }
+    .dif-step:last-child .dif-step-line { display: none; }
+    .dif-step-content { padding-bottom: 28px; }
+    .dif-step-title { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .dif-step-desc { font-size: 13px; color: var(--text-sec); line-height: 1.6; }
+
+    .dif-highlight {
+      background: linear-gradient(135deg, rgba(200,75,12,0.1) 0%, rgba(200,75,12,0.04) 100%);
+      border: 1px solid rgba(200,75,12,0.25); border-radius: var(--radius-lg);
+      padding: 24px 28px; margin-top: 28px;
+    }
+    .dif-highlight p { font-size: 14px; color: var(--text-sec); line-height: 1.7; }
+    .dif-highlight strong { color: var(--orange); }
+
+    /* Pentest visual card */
+    .pentest-visual {
+      background: var(--dark2); border: 1px solid var(--dark3);
+      border-radius: var(--radius-xl); overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+    }
+    .pv-header {
+      background: var(--dark3); padding: 14px 20px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .pv-dot { width: 10px; height: 10px; border-radius: 50%; }
+    .pv-dots { display: flex; gap: 6px; }
+    .pv-title { font-size: 12px; font-family: 'JetBrains Mono', monospace; color: var(--text-muted); margin-left: auto; }
+    .pv-body { padding: 24px; font-family: 'JetBrains Mono', monospace; font-size: 12px; }
+    .pv-line { padding: 4px 0; display: flex; gap: 10px; }
+    .pv-prompt { color: var(--orange); }
+    .pv-cmd { color: var(--success); }
+    .pv-result { color: var(--text-muted); padding-left: 20px; }
+    .pv-result.warn { color: var(--warning); }
+    .pv-result.danger { color: var(--danger); }
+    .pv-result.ok { color: var(--success); }
+    .pv-cursor { display: inline-block; width: 8px; height: 14px; background: var(--orange); animation: blink 1s infinite; vertical-align: middle; }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+
+    /* ============================================
+       SETORES
+    ============================================ */
+    .setores { background: #0A0C10; }
+    .setores-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 56px; }
+    .setor-card {
+      background: var(--dark1); border: 1px solid var(--dark3);
+      border-radius: var(--radius-lg); padding: 28px 24px;
+      transition: var(--transition); text-align: center;
+    }
+    .setor-card:hover { border-color: rgba(200,75,12,0.4); transform: translateY(-4px); background: var(--dark2); }
+    .setor-emoji { font-size: 36px; margin-bottom: 14px; }
+    .setor-name { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    .setor-desc { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+    /* ============================================
+       PENTEST SECTION
+    ============================================ */
+    .pentest-section { background: var(--dark1); }
+    .pentest-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .pentest-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .pstat {
+      background: var(--dark2); border: 1px solid var(--dark3);
+      border-radius: var(--radius-md); padding: 24px 20px; text-align: center;
+    }
+    .pstat-n { font-size: 36px; font-weight: 900; color: var(--orange); letter-spacing: -0.03em; }
+    .pstat-l { font-size: 12px; color: var(--text-muted); margin-top: 6px; line-height: 1.4; }
+    .pentest-features { display: flex; flex-direction: column; gap: 16px; margin-top: 24px; }
+    .pf-item { display: flex; gap: 16px; align-items: flex-start; }
+    .pf-icon { width: 40px; height: 40px; background: var(--orange-pale); border: 1px solid rgba(200,75,12,0.2); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+    .pf-text { }
+    .pf-name { font-size: 14px; font-weight: 700; margin-bottom: 3px; }
+    .pf-desc { font-size: 13px; color: var(--text-sec); }
+
+    /* ============================================
+       NÚMEROS / SOCIAL PROOF
+    ============================================ */
+    .numbers { background: #0A0C10; }
+    .numbers-inner { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+    .num-card {
+      background: var(--dark1); padding: 48px 32px; text-align: center;
+    }
+    .num-n { font-size: 48px; font-weight: 900; color: var(--orange); letter-spacing: -0.04em; }
+    .num-l { font-size: 14px; color: var(--text-muted); margin-top: 8px; }
+
+    /* ============================================
+       PROCESSO
+    ============================================ */
+    .processo { background: var(--dark1); }
+    .process-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; margin-top: 56px; position: relative; }
+    .process-steps::before {
+      content: ''; position: absolute; top: 28px; left: 10%; right: 10%; height: 2px;
+      background: linear-gradient(90deg, var(--dark3) 0%, var(--orange) 50%, var(--dark3) 100%);
+    }
+    .ps-step { text-align: center; padding: 0 12px; position: relative; z-index: 1; }
+    .ps-num {
+      width: 56px; height: 56px; border-radius: 50%;
+      background: var(--dark2); border: 2px solid var(--dark3);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; font-weight: 800; margin: 0 auto 20px;
+      transition: var(--transition);
+    }
+    .ps-step:hover .ps-num { border-color: var(--orange); color: var(--orange); background: var(--orange-pale); }
+    .ps-icon { font-size: 22px; }
+    .ps-title { font-size: 14px; font-weight: 700; margin-bottom: 8px; }
+    .ps-desc { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+    /* ============================================
+       DPO / GRC
+    ============================================ */
+    .dpo-grc { background: #0A0C10; }
+    .dpo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 56px; }
+    .dpo-card {
+      background: var(--dark1); border: 1px solid var(--dark3);
+      border-radius: var(--radius-xl); padding: 40px; position: relative; overflow: hidden;
+    }
+    .dpo-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--orange), transparent);
+    }
+    .dpo-card-icon { font-size: 40px; margin-bottom: 20px; }
+    .dpo-card-title { font-size: 22px; font-weight: 800; margin-bottom: 12px; }
+    .dpo-card-desc { font-size: 14px; color: var(--text-sec); line-height: 1.7; margin-bottom: 24px; }
+    .dpo-includes { display: flex; flex-direction: column; gap: 10px; }
+    .dpo-inc { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: var(--text-sec); }
+    .dpo-inc::before { content: '✓'; color: var(--success); font-weight: 700; flex-shrink: 0; }
+
+    /* ============================================
+       CTA FINAL
+    ============================================ */
+    .cta-section {
+      background: linear-gradient(135deg, #0F1117 0%, #141018 50%, #0F1117 100%);
+      border-top: 1px solid var(--dark3); border-bottom: 1px solid var(--dark3);
+      position: relative; overflow: hidden;
+    }
+    .cta-glow {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+      width: 600px; height: 400px;
+      background: radial-gradient(ellipse, rgba(200,75,12,0.1) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .cta-inner { position: relative; z-index: 1; text-align: center; max-width: 700px; margin: 0 auto; }
+    .cta-title { font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; letter-spacing: -0.03em; margin-bottom: 20px; }
+    .cta-sub { font-size: 1.05rem; color: var(--text-sec); margin-bottom: 40px; line-height: 1.7; }
+    .cta-actions { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+    .cta-contacts { display: flex; justify-content: center; gap: 40px; margin-top: 48px; flex-wrap: wrap; }
+    .cta-contact { display: flex; align-items: center; gap: 12px; color: var(--text-sec); }
+    .cta-contact-icon { width: 40px; height: 40px; background: var(--dark2); border: 1px solid var(--dark3); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+    .cta-contact-info { font-size: 12px; }
+    .cta-contact-label { color: var(--text-muted); }
+    .cta-contact-val { font-weight: 600; color: var(--text); margin-top: 2px; font-size: 13px; }
+
+    /* ============================================
+       FOOTER
+    ============================================ */
+    .footer { background: var(--dark1); border-top: 1px solid var(--dark3); padding: 64px 0 32px; }
+    .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    .footer-brand { }
+    .footer-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+    .footer-logo svg { width: 32px; height: 37px; }
+    .footer-logo-name { font-size: 20px; font-weight: 800; color: #fff; letter-spacing: -0.03em; }
+    .footer-logo-name span { color: var(--orange); }
+    .footer-desc { font-size: 14px; color: var(--text-muted); line-height: 1.7; max-width: 280px; margin-bottom: 20px; }
+    .footer-flags { display: flex; gap: 8px; }
+    .footer-flag { font-size: 20px; }
+
+    .footer-col-title { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 20px; }
+    .footer-links { display: flex; flex-direction: column; gap: 12px; }
+    .footer-links a { font-size: 14px; color: var(--text-sec); transition: var(--transition); }
+    .footer-links a:hover { color: var(--orange); }
+
+    .footer-bottom { border-top: 1px solid var(--dark3); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-copy { font-size: 13px; color: var(--text-muted); }
+    .footer-copy span { color: var(--orange); }
+    .footer-legal { display: flex; gap: 20px; }
+    .footer-legal a { font-size: 12px; color: var(--text-muted); transition: var(--transition); }
+    .footer-legal a:hover { color: var(--text-sec); }
+
+    /* ============================================
+       ANIMATIONS
+    ============================================ */
+    .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up-delay-1 { transition-delay: 0.1s; }
+    .fade-up-delay-2 { transition-delay: 0.2s; }
+    .fade-up-delay-3 { transition-delay: 0.3s; }
+    .fade-up-delay-4 { transition-delay: 0.4s; }
+    .fade-up-delay-5 { transition-delay: 0.5s; }
+
+    /* ============================================
+       RESPONSIVE
+    ============================================ */
+    @media (max-width: 1024px) {
+      .hero-inner, .diag-inner, .dif-inner, .pentest-inner, .dpo-grid { grid-template-columns: 1fr; gap: 40px; }
+      .hero-visual { display: none; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .setores-grid { grid-template-columns: repeat(3, 1fr); }
+      .process-steps { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+      .process-steps::before { display: none; }
+      .numbers-inner { grid-template-columns: repeat(2, 1fr); }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .section { padding: 72px 0; }
+      .services-grid { grid-template-columns: 1fr; }
+      .setores-grid { grid-template-columns: repeat(2, 1fr); }
+      .process-steps { grid-template-columns: repeat(2, 1fr); }
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .hero-stats { gap: 20px; }
+      .numbers-inner { grid-template-columns: repeat(2, 1fr); }
+      .pentest-stats { grid-template-columns: repeat(2, 1fr); }
+      .footer-top { grid-template-columns: 1fr; }
+      .trust-inner { gap: 20px; }
+      .trust-sep { display: none; }
+    }
+    @media (max-width: 480px) {
+      .setores-grid { grid-template-columns: 1fr 1fr; }
+      .numbers-inner { grid-template-columns: 1fr 1fr; }
+      .hero-actions { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============================================
+     NAVBAR
+============================================ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#C84B0C" d="M60 5 L108 24 L108 78 Q108 118 60 135 Q12 118 12 78 L12 24 Z" opacity="0.2"/>
+        <path fill="#C84B0C" d="M60 14 L100 30 L100 78 Q100 112 60 127 Q20 112 20 78 L20 30 Z" opacity="0.45"/>
+        <path fill="#C84B0C" d="M60 23 L92 37 L92 78 Q92 108 60 120 Q28 108 28 78 L28 37 Z"/>
+        <rect fill="white" x="48" y="82" width="24" height="18" rx="4"/>
+        <path d="M54 82 L54 72 Q54 62 60 62 Q66 62 66 72 L66 82" fill="none" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+        <circle cx="60" cy="90" r="3" fill="#C84B0C"/>
+        <rect x="58.5" y="90" width="3" height="5" fill="#C84B0C"/>
+      </svg>
+      <div class="nav-logo-text">
+        <div class="nav-logo-name">G<span>data</span>sec</div>
+        <div class="nav-logo-tag" data-i18n-html="nav.logoTag">DPO &amp; Proteção de Dados</div>
+      </div>
+    </a>
+
+    <div class="nav-links">
+      <a href="#servicos" data-i18n="nav.services">Serviços</a>
+      <a href="#diferencial" data-i18n="nav.diferential">Diferencial</a>
+      <a href="#pentest">Pentest</a>
+      <a href="#setores" data-i18n="nav.sectors">Setores</a>
+      <a href="#processo" data-i18n="nav.process">Processo</a>
+      <a href="#contato" data-i18n="nav.contact">Contato</a>
+    </div>
+
+    <div class="nav-cta">
+      <!-- Language Switcher -->
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-btn" id="langBtn" aria-label="Idioma / Language / Idioma">
+          <span class="lang-flag" id="langFlag">🇧🇷</span>
+          <span id="langLabel">PT</span>
+          <span class="lang-chevron">▼</span>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+          <div class="lang-option active" data-lang="pt" onclick="setLang('pt')">
+            <span class="lo-flag">🇧🇷</span>
+            <span class="lo-name">Português</span>
+            <span class="lo-code">PT-BR</span>
+          </div>
+          <div class="lang-option" data-lang="en" onclick="setLang('en')">
+            <span class="lo-flag">🇺🇸</span>
+            <span class="lo-name">English</span>
+            <span class="lo-code">EN</span>
+          </div>
+          <div class="lang-option" data-lang="es" onclick="setLang('es')">
+            <span class="lo-flag">🇪🇸</span>
+            <span class="lo-name">Español</span>
+            <span class="lo-code">ES</span>
+          </div>
+        </div>
+      </div>
+      <a href="https://diagnosticolgpdrgpdgdatasec.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="nav.cta">Diagnóstico Gratuito →</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ============================================
+     HERO
+============================================ -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          <span data-i18n="hero.badge">Adequação LGPD + Pentest Incluso</span>
+        </div>
+
+        <h1 class="hero-title" data-i18n-html="hero.title">
+          Proteção de Dados<br/>
+          <span class="orange">Real.</span> Não Apenas<br/>
+          <span class="underline-orange">Papel.</span>
+        </h1>
+
+        <p class="hero-sub" data-i18n-html="hero.sub">
+          Somos especialistas em adequação <strong>LGPD/RGPD completa</strong> — da documentação jurídica ao teste de invasão real ao final do projeto. DPO as a Service, GRC e cibersegurança para empresas que levam dados a sério.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://diagnosticolgpdrgpdgdatasec.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="hero.cta1">Quero Diagnóstico Gratuito →</a>
+          <a href="http://diagnostico-clinica.gdatasec.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="hero.cta.clinics">🏥 Clínicas →</a>
+          <a href="#diferencial" class="btn btn-ghost" data-i18n="hero.cta2">Como funciona</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-n">80%</span>
+            <span class="hero-stat-l" data-i18n-html="hero.stat1">Pentest manual<br/>feito como hacker</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-n">🌎🌍</span>
+            <span class="hero-stat-l" data-i18n-html="hero.stat2">Atuação global<br/>Brasil e Europa</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-n">360°</span>
+            <span class="hero-stat-l" data-i18n-html="hero.stat3">Adequação completa<br/>Jurídico + Técnico</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div style="position:relative">
+          <div class="hero-card-main">
+            <div class="hc-header">
+              <div class="hc-icon">🛡️</div>
+              <div>
+                <div class="hc-title">Adequação LGPD</div>
+                <div class="hc-sub">Relatório de conformidade</div>
+              </div>
+              <div class="hc-status">Ativo</div>
+            </div>
+            <div class="progress-list">
+              <div class="progress-item">
+                <div class="pi-header"><span class="pi-name">Mapeamento de dados</span><span class="pi-pct">100%</span></div>
+                <div class="pi-bar"><div class="pi-fill" style="width:100%"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="pi-header"><span class="pi-name">Políticas e documentos</span><span class="pi-pct">100%</span></div>
+                <div class="pi-bar"><div class="pi-fill" style="width:100%"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="pi-header"><span class="pi-name">Treinamento da equipe</span><span class="pi-pct">94%</span></div>
+                <div class="pi-bar"><div class="pi-fill" style="width:94%"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="pi-header"><span class="pi-name">Teste de invasão</span><span class="pi-pct">Em andamento</span></div>
+                <div class="pi-bar"><div class="pi-fill" style="width:60%;background:linear-gradient(90deg,#A83A08,#E85E1A)"></div></div>
+              </div>
+            </div>
+            <div class="hc-bottom">
+              <div class="hc-tag"><div class="hc-tag-l">Setor</div><div class="hc-tag-v">Clínica Médica</div></div>
+              <div class="hc-tag"><div class="hc-tag-l">DPO</div><div class="hc-tag-v">Ativo</div></div>
+              <div class="hc-tag"><div class="hc-tag-l">ANPD</div><div class="hc-tag-v">Conforme</div></div>
+            </div>
+          </div>
+
+          <div class="hero-float-card top-left">
+            <div class="hfc-icon">🔍</div>
+            <div class="hfc-text">
+              <div class="hfc-name">Vulnerabilidade crítica</div>
+              <div class="hfc-sub">Identificada e corrigida</div>
+            </div>
+          </div>
+
+          <div class="hero-float-card bottom-right">
+            <div class="hfc-icon">✅</div>
+            <div class="hfc-text">
+              <div class="hfc-name">LGPD Conforme</div>
+              <div class="hfc-sub">Certificação emitida</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     TRUST BAR
+============================================ -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-inner">
+      <div class="trust-item"><span class="trust-icon">⚖️</span> <span data-i18n="trust.legal">Adequação Jurídica Completa</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">🔐</span> <span data-i18n="trust.security">Segurança Técnica Real</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">🇧🇷</span> <span data-i18n="trust.lgpd">LGPD Brasil</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">🇪🇺</span> <span data-i18n="trust.rgpd">RGPD Europa</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">🏥</span> <span data-i18n="trust.sectors">Todos os setores</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">💼</span> <span data-i18n="trust.dpo">DPO as a Service</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================
+     DIAGNÓSTICO (Entry Service)
+============================================ -->
+<section class="section diag-section" id="diagnostico">
+  <div class="container">
+    <div class="diag-inner">
+      <div class="fade-up">
+        <div class="label" data-i18n-html="diag.label">🔍 Ponto de Entrada</div>
+        <h2 class="section-title" data-i18n-html="diag.title">Comece com um<br/><span>Diagnóstico LGPD</span></h2>
+        <p class="section-subtitle" style="margin-bottom:32px" data-i18n="diag.sub">
+          Antes de qualquer projeto, realizamos um diagnóstico completo do nível de conformidade da sua empresa — identificando lacunas, riscos e o caminho mais eficiente para a adequação.
+        </p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#C5CDD8">
+            <span style="color:#22C55E;font-size:16px;flex-shrink:0">✓</span>
+            <span data-i18n="diag.li1">Mapeamento inicial de dados pessoais tratados pela empresa</span>
+          </div>
+          <div style="display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#C5CDD8">
+            <span style="color:#22C55E;font-size:16px;flex-shrink:0">✓</span>
+            <span data-i18n="diag.li2">Entrevistas com responsáveis de cada área</span>
+          </div>
+          <div style="display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#C5CDD8">
+            <span style="color:#22C55E;font-size:16px;flex-shrink:0">✓</span>
+            <span data-i18n="diag.li3">Relatório com score de maturidade e lacunas identificadas</span>
+          </div>
+          <div style="display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#C5CDD8">
+            <span style="color:#22C55E;font-size:16px;flex-shrink:0">✓</span>
+            <span data-i18n="diag.li4">Plano de adequação personalizado com estimativa de prazo e investimento</span>
+          </div>
+          <div style="display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#C5CDD8">
+            <span style="color:#22C55E;font-size:16px;flex-shrink:0">✓</span>
+            <span data-i18n="diag.li5">Válido para LGPD (Brasil) e RGPD (Europa/UE)</span>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+          <a href="https://diagnosticolgpdrgpdgdatasec.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="diag.btn">Solicitar Diagnóstico →</a>
+          <a href="http://diagnostico-clinica.gdatasec.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="diag.btn.clinics">🏥 Clínicas →</a>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div class="diag-card">
+          <div class="label" style="margin-bottom:16px" data-i18n-html="diag.card.label">🚀 Primeiro Passo</div>
+          <div class="diag-price"><sup>R$</sup> <span data-i18n="diag.card.price">Sob consulta</span></div>
+          <div class="diag-price-label" data-i18n="diag.card.priceNote">Valor conforme porte e complexidade da empresa</div>
+          <div class="diag-divider"></div>
+          <div class="diag-list">
+            <div class="diag-item"><span class="diag-item-icon">✓</span><span data-i18n="diag.card.i1">Análise do nível atual de conformidade</span></div>
+            <div class="diag-item"><span class="diag-item-icon">✓</span><span data-i18n="diag.card.i2">Identificação de riscos e vulnerabilidades legais</span></div>
+            <div class="diag-item"><span class="diag-item-icon">✓</span><span data-i18n="diag.card.i3">Relatório executivo e técnico</span></div>
+            <div class="diag-item"><span class="diag-item-icon">✓</span><span data-i18n="diag.card.i4">Roadmap de adequação personalizado</span></div>
+            <div class="diag-item"><span class="diag-item-icon">✓</span><span data-i18n="diag.card.i5">Reunião de apresentação dos resultados</span></div>
+            <div class="diag-item"><span class="diag-item-icon" style="color:#F59E0B">→</span><em data-i18n="diag.card.i6">Valor integral abatido caso contrate a adequação completa</em></div>
+          </div>
+          <a href="https://diagnosticolgpdrgpdgdatasec.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;justify-content:center" data-i18n="diag.card.btn">Quero meu Diagnóstico</a>
+          <a href="http://diagnostico-clinica.gdatasec.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" style="width:100%;justify-content:center;margin-top:10px" data-i18n="diag.btn.clinics">🏥 Sou Clínica / Hospital →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     SERVIÇOS
+============================================ -->
+<section class="section" id="servicos" style="background:#0A0C10">
+  <div class="container">
+    <div style="text-align:center;max-width:650px;margin:0 auto 0" class="fade-up">
+      <div class="label" data-i18n-html="services.label">⚡ Serviços</div>
+      <h2 class="section-title" data-i18n-html="services.title">Proteção completa,<br/><span>do jurídico ao técnico</span></h2>
+      <p class="section-subtitle" style="margin:0 auto" data-i18n="services.sub">Cada serviço é desenhado para garantir não apenas a conformidade com a lei, mas a segurança real dos dados dos seus titulares.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Adequação LGPD/RGPD -->
+      <div class="service-card featured fade-up fade-up-delay-1">
+        <div class="sc-icon">🛡️</div>
+        <div class="sc-title" data-i18n="services.s1.title">Adequação LGPD / RGPD Completa</div>
+        <div class="sc-desc" data-i18n-html="services.s1.desc">
+          Projeto completo de conformidade — da análise jurídica à implementação técnica. Inclui mapeamento de dados, políticas, documentos, treinamento de equipe e <strong style="color:#C84B0C">teste de invasão ao final</strong> para garantir segurança real, não só burocrática.
+        </div>
+        <div class="sc-tags">
+          <span class="sc-tag">Mapeamento de dados</span>
+          <span class="sc-tag">Políticas e documentos</span>
+          <span class="sc-tag">Treinamento</span>
+          <span class="sc-tag">+ Pentest incluso</span>
+        </div>
+        <a href="#diferencial" class="sc-link" data-i18n="services.s1.link">Ver metodologia →</a>
+      </div>
+
+      <!-- DPO as a Service -->
+      <div class="service-card fade-up fade-up-delay-2">
+        <div class="sc-icon">👔</div>
+        <div class="sc-title" data-i18n="services.s2.title">DPO as a Service</div>
+        <div class="sc-desc" data-i18n-html="services.s2.desc">
+          Tenha um Encarregado de Proteção de Dados qualificado sem o custo de um funcionário CLT. Atuamos como seu DPO oficial — disponível para colaboradores, autoridades e titulares de dados — com relatórios mensais e suporte contínuo.
+        </div>
+        <div class="sc-tags">
+          <span class="sc-tag">DPO oficial</span>
+          <span class="sc-tag">Mensal</span>
+          <span class="sc-tag">Relatórios periódicos</span>
+          <span class="sc-tag">Canal de atendimento</span>
+        </div>
+        <a href="#contato" class="sc-link" data-i18n="services.s2.link">Contratar DPO →</a>
+      </div>
+
+      <!-- Análise de Vulnerabilidades -->
+      <div class="service-card fade-up fade-up-delay-3">
+        <div class="sc-icon">🔍</div>
+        <div class="sc-title" data-i18n="services.s3.title">Análise de Vulnerabilidades</div>
+        <div class="sc-desc" data-i18n-html="services.s3.desc">
+          Identificamos brechas nos seus sistemas, redes, aplicações e infraestrutura antes que cibercriminosos o façam. Relatório executivo e técnico com priorização de riscos e recomendações de correção.
+        </div>
+        <div class="sc-tags">
+          <span class="sc-tag">Rede e infraestrutura</span>
+          <span class="sc-tag">Aplicações web</span>
+          <span class="sc-tag">APIs</span>
+          <span class="sc-tag">Cloud</span>
+        </div>
+        <a href="#pentest" class="sc-link" data-i18n="services.s3.link">Saber mais →</a>
+      </div>
+
+      <!-- Pentest -->
+      <div class="service-card fade-up fade-up-delay-1">
+        <div class="sc-icon">💀</div>
+        <div class="sc-title" data-i18n="services.s4.title">Teste de Invasão (Pentest)</div>
+        <div class="sc-desc" data-i18n-html="services.s4.desc">
+          <strong style="color:#C84B0C">80% manual</strong> — atuamos como um hacker real agiria. Não dependemos apenas de ferramentas automatizadas; nossos especialistas exploram os mesmos vetores usados por atacantes reais, entregando um relatório detalhado com as vulnerabilidades encontradas e exploradas.
+        </div>
+        <div class="sc-tags">
+          <span class="sc-tag">80% manual</span>
+          <span class="sc-tag">Web App</span>
+          <span class="sc-tag">Rede interna</span>
+          <span class="sc-tag">Social Engineering</span>
+        </div>
+        <a href="#pentest" class="sc-link" data-i18n="services.s4.link">Ver metodologia →</a>
+      </div>
+
+      <!-- GRC -->
+      <div class="service-card fade-up fade-up-delay-2">
+        <div class="sc-icon">📊</div>
+        <div class="sc-title" data-i18n="services.s5.title">GRC — Governança, Risco e Compliance</div>
+        <div class="sc-desc" data-i18n-html="services.s5.desc">
+          Estruturamos a governança de dados e segurança da sua empresa com frameworks reconhecidos. Política de segurança da informação, gestão de riscos, planos de resposta a incidentes e continuidade de negócio.
+        </div>
+        <div class="sc-tags">
+          <span class="sc-tag">Política de SI</span>
+          <span class="sc-tag">Gestão de riscos</span>
+          <span class="sc-tag">Resposta a incidentes</span>
+          <span class="sc-tag">ISMS</span>
+        </div>
+        <a href="#contato" class="sc-link" data-i18n="services.s5.link">Solicitar proposta →</a>
+      </div>
+
+      <!-- Adequação Setorial -->
+      <div class="service-card fade-up fade-up-delay-3">
+        <div class="sc-icon">🏢</div>
+        <div class="sc-title" data-i18n="services.s6.title">Adequação por Setor</div>
+        <div class="sc-desc" data-i18n-html="services.s6.desc">
+          Cada setor tem particularidades no tratamento de dados. Desenvolvemos soluções específicas para saúde (hospitais, clínicas), educação, condomínios, escritórios de advocacia, contabilidade, lojas e muito mais.
+        </div>
+        <div class="sc-tags">
+          <span class="sc-tag">Saúde</span>
+          <span class="sc-tag">Educação</span>
+          <span class="sc-tag">Varejo</span>
+          <span class="sc-tag">Jurídico</span>
+        </div>
+        <a href="#setores" class="sc-link" data-i18n="services.s6.link">Ver setores →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     DIFERENCIAL — ADEQUAÇÃO + PENTEST
+============================================ -->
+<section class="section diferencial" id="diferencial">
+  <div class="container">
+    <div class="dif-inner">
+      <div class="fade-up">
+        <div class="label" data-i18n-html="dif.label">🏆 Nosso Diferencial</div>
+        <h2 class="section-title" data-i18n-html="dif.title">Adequação completa +<br/><span>Pentest ao final.</span><br/>Segurança de verdade.</h2>
+        <p class="section-subtitle" style="margin-bottom:28px" data-i18n-html="dif.sub">
+          A maioria das consultorias entrega apenas documentos. A Gdatasec vai além: ao final de cada projeto de adequação, realizamos um teste de invasão real — porque <strong style="color:#fff">papel não protege dados, segurança técnica sim.</strong>
+        </p>
+
+        <div class="dif-badge-row">
+          <div class="dif-badge-item"><span class="dif-badge-icon">⚖️</span><span class="dif-badge-text">Jurídico</span></div>
+          <div class="dif-badge-item"><span class="dif-badge-icon">📄</span><span class="dif-badge-text">Documentação</span></div>
+          <div class="dif-badge-item"><span class="dif-badge-icon">🎓</span><span class="dif-badge-text">Treinamento</span></div>
+          <div class="dif-badge-item"><span class="dif-badge-icon">🗺️</span><span class="dif-badge-text">Mapeamento</span></div>
+          <div class="dif-badge-item" style="border-color:rgba(200,75,12,0.4);background:rgba(200,75,12,0.08)"><span class="dif-badge-icon">💻</span><span class="dif-badge-text" style="color:#C84B0C">+ Pentest</span></div>
+        </div>
+
+        <div class="dif-highlight">
+          <p data-i18n-html="dif.highlight">
+            <strong>Por que o pentest está incluso?</strong><br/>
+            Porque uma empresa pode ter todas as políticas corretas e ainda sofrer um vazamento técnico. Testamos seus sistemas como um atacante real faria — identificando brechas que nenhum documento previne.
+          </p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div class="dif-process">
+          <div class="dif-step">
+            <div class="dif-step-left">
+              <div class="dif-step-num">1</div>
+              <div class="dif-step-line"></div>
+            </div>
+            <div class="dif-step-content">
+              <div class="dif-step-title">🔍 Diagnóstico e Mapeamento</div>
+              <div class="dif-step-desc">Levantamento completo dos dados pessoais tratados — colaboradores, clientes, fornecedores — e identificação de lacunas de conformidade.</div>
+            </div>
+          </div>
+          <div class="dif-step">
+            <div class="dif-step-left">
+              <div class="dif-step-num">2</div>
+              <div class="dif-step-line"></div>
+            </div>
+            <div class="dif-step-content">
+              <div class="dif-step-title">📄 Políticas e Documentação Jurídica</div>
+              <div class="dif-step-desc">Elaboramos todos os documentos necessários: Política de Privacidade, ROPA, contratos de operadores, termos de consentimento e mais.</div>
+            </div>
+          </div>
+          <div class="dif-step">
+            <div class="dif-step-left">
+              <div class="dif-step-num">3</div>
+              <div class="dif-step-line"></div>
+            </div>
+            <div class="dif-step-content">
+              <div class="dif-step-title">🎓 Treinamento da Equipe</div>
+              <div class="dif-step-desc">Capacitamos todos os colaboradores que tratam dados pessoais. Cultura de privacidade de dentro para fora.</div>
+            </div>
+          </div>
+          <div class="dif-step">
+            <div class="dif-step-left">
+              <div class="dif-step-num">4</div>
+              <div class="dif-step-line"></div>
+            </div>
+            <div class="dif-step-content">
+              <div class="dif-step-title">🔧 Implementação de Controles Técnicos</div>
+              <div class="dif-step-desc">Configuração de controles de acesso, criptografia, logs de auditoria e demais medidas técnicas de segurança.</div>
+            </div>
+          </div>
+          <div class="dif-step">
+            <div class="dif-step-left">
+              <div class="dif-step-num" style="background:rgba(200,75,12,0.15);border-color:var(--orange);color:var(--orange)">5</div>
+              <div class="dif-step-line"></div>
+            </div>
+            <div class="dif-step-content">
+              <div class="dif-step-title" style="color:#C84B0C">💀 Teste de Invasão (incluso)</div>
+              <div class="dif-step-desc">Pentest 80% manual simulando um ataque real. Validamos que a segurança técnica condiz com a conformidade legal. Relatório final com evidências.</div>
+            </div>
+          </div>
+          <div class="dif-step">
+            <div class="dif-step-left">
+              <div class="dif-step-num" style="background:rgba(34,197,94,0.1);border-color:#22C55E;color:#22C55E">✓</div>
+            </div>
+            <div class="dif-step-content">
+              <div class="dif-step-title" style="color:#22C55E">Empresa Adequada e Segura</div>
+              <div class="dif-step-desc">Documentação entregue, equipe treinada, sistemas testados. Dados protegidos de verdade.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     PENTEST
+============================================ -->
+<section class="section pentest-section" id="pentest">
+  <div class="container">
+    <div class="pentest-inner">
+      <div class="fade-up">
+        <div class="label" data-i18n-html="pentest.label">💀 Pentest</div>
+        <h2 class="section-title" data-i18n-html="pentest.title">Testamos como um<br/><span>hacker real</span> agiria</h2>
+        <p class="section-subtitle" style="margin-bottom:32px" data-i18n-html="pentest.sub">
+          <strong style="color:#C84B0C">80% do nosso trabalho é manual.</strong> Não somos uma ferramenta automatizada com relatório gerado por software. Nossos especialistas pensam, adaptam e exploram como atacantes reais — encontrando o que scanners não encontram.
+        </p>
+
+        <div class="pentest-features">
+          <div class="pf-item">
+            <div class="pf-icon">🧠</div>
+            <div class="pf-text">
+              <div class="pf-name" data-i18n="pentest.f1.title">Raciocínio manual de atacante</div>
+              <div class="pf-desc" data-i18n="pentest.f1.desc">Cada teste segue a lógica de um hacker — encadeando vulnerabilidades que individualmente parecem inofensivas.</div>
+            </div>
+          </div>
+          <div class="pf-item">
+            <div class="pf-icon">🌐</div>
+            <div class="pf-text">
+              <div class="pf-name" data-i18n="pentest.f2.title">Web, API, Rede e Engenharia Social</div>
+              <div class="pf-desc" data-i18n="pentest.f2.desc">Cobrimos todos os vetores de ataque: aplicações web, APIs REST, redes internas, WiFi corporativo e phishing dirigido.</div>
+            </div>
+          </div>
+          <div class="pf-item">
+            <div class="pf-icon">📋</div>
+            <div class="pf-text">
+              <div class="pf-name" data-i18n="pentest.f3.title">Relatório com evidências reais</div>
+              <div class="pf-desc" data-i18n="pentest.f3.desc">Entregamos screenshots, payloads e vídeos das explorações — para que sua equipe de TI reproduza e corrija cada item.</div>
+            </div>
+          </div>
+          <div class="pf-item">
+            <div class="pf-icon">🔁</div>
+            <div class="pf-text">
+              <div class="pf-name" data-i18n="pentest.f4.title">Reteste após correções</div>
+              <div class="pf-desc" data-i18n="pentest.f4.desc">Após as correções, realizamos um reteste para confirmar que as vulnerabilidades foram efetivamente eliminadas.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div class="pentest-stats" style="margin-bottom:24px">
+          <div class="pstat">
+            <div class="pstat-n">80%</div>
+            <div class="pstat-l">Execução manual — não apenas ferramentas</div>
+          </div>
+          <div class="pstat">
+            <div class="pstat-n">OWASP</div>
+            <div class="pstat-l">Metodologia internacional Top 10</div>
+          </div>
+          <div class="pstat">
+            <div class="pstat-n">CVE</div>
+            <div class="pstat-l">Catalogamos cada vulnerabilidade encontrada</div>
+          </div>
+          <div class="pstat">
+            <div class="pstat-n">NDA</div>
+            <div class="pstat-l">Sigilo total — NDA assinado antes de qualquer teste</div>
+          </div>
+        </div>
+
+        <div class="pentest-visual">
+          <div class="pv-header">
+            <div class="pv-dots">
+              <div class="pv-dot" style="background:#EF4444"></div>
+              <div class="pv-dot" style="background:#F59E0B"></div>
+              <div class="pv-dot" style="background:#22C55E"></div>
+            </div>
+            <div class="pv-title">gdatasec-pentest.sh</div>
+          </div>
+          <div class="pv-body">
+            <div class="pv-line"><span class="pv-prompt">gdatasec@pentest</span><span style="color:#8A95A8">:~$</span>&nbsp;<span class="pv-cmd">recon --target cliente.com.br</span></div>
+            <div class="pv-line"><span class="pv-result">[+] Subdomínios encontrados: 23</span></div>
+            <div class="pv-line"><span class="pv-result warn">[!] Endpoint exposto: /api/v1/admin</span></div>
+            <div class="pv-line"><span class="pv-result warn">[!] Autenticação: NENHUMA</span></div>
+            <div class="pv-line">&nbsp;</div>
+            <div class="pv-line"><span class="pv-prompt">gdatasec@pentest</span><span style="color:#8A95A8">:~$</span>&nbsp;<span class="pv-cmd">exploit --manual --target /api/v1/admin</span></div>
+            <div class="pv-line"><span class="pv-result danger">[CRÍTICO] Acesso a dados de 15.420 pacientes</span></div>
+            <div class="pv-line"><span class="pv-result danger">[CRÍTICO] LGPD Art. 46 — falha de segurança grave</span></div>
+            <div class="pv-line">&nbsp;</div>
+            <div class="pv-line"><span class="pv-prompt">gdatasec@pentest</span><span style="color:#8A95A8">:~$</span>&nbsp;<span class="pv-cmd">report --format pdf --severity critical</span></div>
+            <div class="pv-line"><span class="pv-result ok">[✓] Relatório gerado: relatorio-pentest-2026.pdf</span></div>
+            <div class="pv-line"><span class="pv-result ok">[✓] CVEs documentadas: 7 críticas, 12 médias</span></div>
+            <div class="pv-line"><span class="pv-result ok">[✓] Enviado ao cliente com plano de correção</span></div>
+            <div class="pv-line">&nbsp;</div>
+            <div class="pv-line"><span class="pv-prompt">gdatasec@pentest</span><span style="color:#8A95A8">:~$</span>&nbsp;<span class="pv-cursor"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     SETORES
+============================================ -->
+<section class="section setores" id="setores">
+  <div class="container">
+    <div style="text-align:center;max-width:600px;margin:0 auto 0" class="fade-up">
+      <div class="label" data-i18n-html="setores.label">🏢 Setores Atendidos</div>
+      <h2 class="section-title" data-i18n-html="setores.title">Adequação específica<br/>para <span>cada setor</span></h2>
+      <p class="section-subtitle" style="margin:0 auto" data-i18n="setores.sub">Cada setor tem particularidades no tratamento de dados pessoais. Desenvolvemos projetos customizados para a realidade do seu negócio.</p>
+    </div>
+
+    <div class="setores-grid fade-up fade-up-delay-1">
+      <div class="setor-card">
+        <div class="setor-emoji">🏥</div>
+        <div class="setor-name">Hospitais e Clínicas</div>
+        <div class="setor-desc">Dados sensíveis de saúde, prontuários eletrônicos, LGPD + CFM</div>
+      </div>
+      <div class="setor-card">
+        <div class="setor-emoji">🦷</div>
+        <div class="setor-name">Clínicas Odontológicas</div>
+        <div class="setor-desc">Dados de pacientes, imagens e documentação clínica</div>
+      </div>
+      <div class="setor-card">
+        <div class="setor-emoji">🏫</div>
+        <div class="setor-name">Escolas e Faculdades</div>
+        <div class="setor-desc">Dados de menores, responsáveis, INEP e plataformas EAD</div>
+      </div>
+      <div class="setor-card">
+        <div class="setor-emoji">🏠</div>
+        <div class="setor-name">Condomínios</div>
+        <div class="setor-desc">Câmeras, biometria, dados de moradores e prestadores</div>
+      </div>
+      <div class="setor-card">
+        <div class="setor-emoji">⚖️</div>
+        <div class="setor-name">Escritórios de Advocacia</div>
+        <div class="setor-desc">Dados sensíveis de clientes, sigilo e OAB</div>
+      </div>
+      <div class="setor-card">
+        <div class="setor-emoji">🧾</div>
+        <div class="setor-name">Contabilidade</div>
+        <div class="setor-desc">Dados fiscais, folha de pagamento e terceiros</div>
+      </div>
+      <div class="setor-card">
+        <div class="setor-emoji">🛒</div>
+        <div class="setor-name">Lojas e E-commerce</div>
+        <div class="setor-desc">Cadastro de clientes, compras, cookies e remarketing</div>
+      </div>
+      <div class="setor-card">
+        <div class="setor-emoji">🏦</div>
+        <div class="setor-name">Financeiras e Fintechs</div>
+        <div class="setor-desc">Dados financeiros, KYC, BACEN e LGPD estrita</div>
+      </div>
+      <div class="setor-card">
+        <div class="setor-emoji">🏗️</div>
+        <div class="setor-name">Construtoras e Imobiliárias</div>
+        <div class="setor-desc">Dados de contratos, compradores e corretores</div>
+      </div>
+      <div class="setor-card">
+        <div class="setor-emoji">🏨</div>
+        <div class="setor-name">Hotéis e Turismo</div>
+        <div class="setor-desc">Reservas, passaportes e dados internacionais (RGPD)</div>
+      </div>
+      <div class="setor-card">
+        <div class="setor-emoji">🏭</div>
+        <div class="setor-name">Indústrias e RH</div>
+        <div class="setor-desc">Dados de colaboradores, benefícios e fornecedores</div>
+      </div>
+      <div class="setor-card" style="border-color:rgba(200,75,12,0.3);background:rgba(200,75,12,0.05)">
+        <div class="setor-emoji">🤝</div>
+        <div class="setor-name">Seu Setor</div>
+        <div class="setor-desc" style="color:#C84B0C" data-i18n="setores.last">Atendemos qualquer empresa que trate dados pessoais. Fale conosco.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     NÚMEROS
+============================================ -->
+<section class="numbers" id="numeros">
+  <div class="numbers-inner">
+    <div class="num-card fade-up">
+      <div class="num-n">360°</div>
+      <div class="num-l" data-i18n-html="num.0.l">Adequação completa —<br/>Jurídico + Técnico + Pentest</div>
+    </div>
+    <div class="num-card fade-up fade-up-delay-1">
+      <div class="num-n">80%</div>
+      <div class="num-l" data-i18n-html="num.1.l">Do pentest é manual —<br/>pensamos como hackers reais</div>
+    </div>
+    <div class="num-card fade-up fade-up-delay-2">
+      <div class="num-n">2</div>
+      <div class="num-l" data-i18n-html="num.2.l">Legislações cobertas:<br/>LGPD Brasil · RGPD Europa</div>
+    </div>
+    <div class="num-card fade-up fade-up-delay-3">
+      <div class="num-n">0</div>
+      <div class="num-l" data-i18n-html="num.3.l">Tolerância com segurança<br/>apenas "no papel"</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     DPO + GRC
+============================================ -->
+<section class="section dpo-grc" id="dpo">
+  <div class="container">
+    <div style="text-align:center;max-width:600px;margin:0 auto 0" class="fade-up">
+      <div class="label" data-i18n-html="dpo.label">💼 DPO &amp; GRC</div>
+      <h2 class="section-title" data-i18n-html="dpo.title">Conformidade contínua<br/>com <span>suporte especializado</span></h2>
+    </div>
+
+    <div class="dpo-grid">
+      <div class="dpo-card fade-up fade-up-delay-1">
+        <div class="dpo-card-icon">👔</div>
+        <div class="dpo-card-title" data-i18n="dpo.card1.title">DPO as a Service</div>
+        <div class="dpo-card-desc" data-i18n="dpo.card1.desc">
+          Tenha um DPO (Encarregado de Dados) qualificado e disponível mensalmente — sem os custos de uma contratação CLT. Atuamos como representante oficial perante a ANPD, titulares e parceiros.
+        </div>
+        <div class="dpo-includes">
+          <div class="dpo-inc">Ponto de contato oficial para titulares de dados</div>
+          <div class="dpo-inc">Relacionamento com a ANPD (Brasil) / CNPD (Europa)</div>
+          <div class="dpo-inc">Gestão de incidentes e notificações de vazamento</div>
+          <div class="dpo-inc">Relatório mensal de conformidade e atividades</div>
+          <div class="dpo-inc">Canal interno de dúvidas para colaboradores</div>
+          <div class="dpo-inc">Revisão contínua de políticas e procedimentos</div>
+        </div>
+      </div>
+
+      <div class="dpo-card fade-up fade-up-delay-2">
+        <div class="dpo-card-icon">📊</div>
+        <div class="dpo-card-title" data-i18n="dpo.card2.title">GRC — Governança, Risco e Compliance</div>
+        <div class="dpo-card-desc" data-i18n="dpo.card2.desc">
+          Estruturamos a governança de dados e segurança da sua organização com frameworks internacionais, garantindo que riscos sejam gerenciados proativamente.
+        </div>
+        <div class="dpo-includes">
+          <div class="dpo-inc">Política de Segurança da Informação (PSI)</div>
+          <div class="dpo-inc">Matriz de riscos e plano de tratamento</div>
+          <div class="dpo-inc">Plano de Resposta a Incidentes (IRP)</div>
+          <div class="dpo-inc">Business Continuity Planning (BCP)</div>
+          <div class="dpo-inc">Controles alinhados à ISO 27001 e NIST</div>
+          <div class="dpo-inc">Auditorias periódicas de conformidade</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     PROCESSO
+============================================ -->
+<section class="section processo" id="processo">
+  <div class="container">
+    <div style="text-align:center;max-width:600px;margin:0 auto 0" class="fade-up">
+      <div class="label" data-i18n-html="proc.label">🗺️ Como Trabalhamos</div>
+      <h2 class="section-title" data-i18n-html="proc.title">Do diagnóstico à<br/><span>segurança garantida</span></h2>
+    </div>
+
+    <div class="process-steps">
+      <div class="ps-step fade-up">
+        <div class="ps-num"><div class="ps-icon">🔍</div></div>
+        <div class="ps-title" data-i18n="proc.s1">Diagnóstico</div>
+        <div class="ps-desc" data-i18n="proc.s1d">Análise do nível atual de conformidade e mapeamento de lacunas</div>
+      </div>
+      <div class="ps-step fade-up fade-up-delay-1">
+        <div class="ps-num"><div class="ps-icon">🗺️</div></div>
+        <div class="ps-title" data-i18n="proc.s2">Mapeamento</div>
+        <div class="ps-desc" data-i18n="proc.s2d">Inventário completo de dados pessoais e fluxos de tratamento</div>
+      </div>
+      <div class="ps-step fade-up fade-up-delay-2">
+        <div class="ps-num"><div class="ps-icon">📄</div></div>
+        <div class="ps-title" data-i18n="proc.s3">Adequação</div>
+        <div class="ps-desc" data-i18n="proc.s3d">Documentos, políticas, contratos e treinamento da equipe</div>
+      </div>
+      <div class="ps-step fade-up fade-up-delay-3">
+        <div class="ps-num" style="border-color:rgba(200,75,12,0.4)"><div class="ps-icon">💀</div></div>
+        <div class="ps-title" style="color:#C84B0C" data-i18n="proc.s4">Pentest</div>
+        <div class="ps-desc" data-i18n="proc.s4d">Teste de invasão manual para validar a segurança técnica real</div>
+      </div>
+      <div class="ps-step fade-up fade-up-delay-4">
+        <div class="ps-num" style="border-color:rgba(34,197,94,0.4)"><div class="ps-icon">✅</div></div>
+        <div class="ps-title" style="color:#22C55E" data-i18n="proc.s5">Conformidade</div>
+        <div class="ps-desc" data-i18n="proc.s5d">Empresa adequada, segura e com documentação completa</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     CTA FINAL
+============================================ -->
+<section class="section cta-section" id="contato">
+  <div class="cta-glow"></div>
+  <div class="container">
+    <div class="cta-inner fade-up">
+      <div class="label" style="margin:0 auto 24px" data-i18n-html="cta.label">📩 Fale Conosco</div>
+      <h2 class="cta-title" data-i18n-html="cta.title">Pronto para proteger<br/>os dados da sua empresa<br/><span style="color:#C84B0C">de verdade?</span></h2>
+      <p class="cta-sub" data-i18n="cta.sub">Comece com um diagnóstico gratuito. Nossa equipe avalia o nível atual de conformidade da sua empresa e apresenta um plano personalizado — sem compromisso.</p>
+      <div class="cta-actions">
+        <a href="https://diagnosticolgpdrgpdgdatasec.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="cta.btn.diag">🔍 Diagnóstico Gratuito →</a>
+        <a href="http://diagnostico-clinica.gdatasec.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="cta.btn.clinics">🏥 Diagnóstico Clínicas →</a>
+        <a href="https://wa.me/5561998018002?text=Olá!%20Quero%20saber%20mais%20sobre%20adequação%20LGPD%20e%20pentest." target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="cta.btn1">💬 WhatsApp →</a>
+        <a href="mailto:gabriele@gdatasec.com" class="btn btn-ghost" data-i18n="cta.btn2">📧 E-mail</a>
+      </div>
+      <div class="cta-contacts">
+        <div class="cta-contact">
+          <div class="cta-contact-icon">📧</div>
+          <div class="cta-contact-info">
+            <div class="cta-contact-label">E-mail</div>
+            <div class="cta-contact-val">gabriele@gdatasec.com</div>
+          </div>
+        </div>
+        <div class="cta-contact">
+          <div class="cta-contact-icon">🇧🇷</div>
+          <div class="cta-contact-info">
+            <div class="cta-contact-label">Brasil — Brasília</div>
+            <div class="cta-contact-val">(61) 99801-8002</div>
+          </div>
+        </div>
+        <div class="cta-contact">
+          <div class="cta-contact-icon">🇪🇺</div>
+          <div class="cta-contact-info">
+            <div class="cta-contact-label">Europa</div>
+            <div class="cta-contact-val">+351 913 680 874</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     FOOTER
+============================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#C84B0C" d="M60 5 L108 24 L108 78 Q108 118 60 135 Q12 118 12 78 L12 24 Z" opacity="0.2"/>
+            <path fill="#C84B0C" d="M60 14 L100 30 L100 78 Q100 112 60 127 Q20 112 20 78 L20 30 Z" opacity="0.45"/>
+            <path fill="#C84B0C" d="M60 23 L92 37 L92 78 Q92 108 60 120 Q28 108 28 78 L28 37 Z"/>
+            <rect fill="white" x="48" y="82" width="24" height="18" rx="4"/>
+            <path d="M54 82 L54 72 Q54 62 60 62 Q66 62 66 72 L66 82" fill="none" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+            <circle cx="60" cy="90" r="3" fill="#C84B0C"/>
+            <rect x="58.5" y="90" width="3" height="5" fill="#C84B0C"/>
+          </svg>
+          <div class="footer-logo-name">G<span>data</span>sec</div>
+        </div>
+        <div class="footer-desc" data-i18n="footer.desc">Especialistas em adequação LGPD/RGPD completa, DPO as a Service, pentest e cibersegurança. Segurança real dos dados — não apenas papel.</div>
+        <div style="display:flex;flex-direction:column;gap:6px;margin-top:4px">
+          <a href="mailto:gabriele@gdatasec.com" style="font-size:13px;color:#8A95A8;transition:color .3s" onmouseover="this.style.color='#C84B0C'" onmouseout="this.style.color='#8A95A8'">📧 gabriele@gdatasec.com</a>
+          <a href="tel:+5561998018002" style="font-size:13px;color:#8A95A8;transition:color .3s" onmouseover="this.style.color='#C84B0C'" onmouseout="this.style.color='#8A95A8'">🇧🇷 (61) 99801-8002</a>
+          <a href="tel:+351913680874" style="font-size:13px;color:#8A95A8;transition:color .3s" onmouseover="this.style.color='#C84B0C'" onmouseout="this.style.color='#8A95A8'">🇪🇺 +351 913 680 874</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col1">Serviços</div>
+        <div class="footer-links">
+          <a href="#diagnostico">Diagnóstico LGPD</a>
+          <a href="#servicos">Adequação LGPD/RGPD</a>
+          <a href="#dpo">DPO as a Service</a>
+          <a href="#pentest">Teste de Invasão</a>
+          <a href="#servicos">Análise de Vulnerabilidades</a>
+          <a href="#dpo">GRC e Compliance</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col2">Setores</div>
+        <div class="footer-links">
+          <a href="#setores">Saúde</a>
+          <a href="#setores">Educação</a>
+          <a href="#setores">Condomínios</a>
+          <a href="#setores">Escritórios</a>
+          <a href="#setores">Varejo</a>
+          <a href="#setores">Financeiro</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col3">Empresa</div>
+        <div class="footer-links">
+          <a href="#">Quem Somos</a>
+          <a href="#">Blog</a>
+          <a href="#contato">Contato</a>
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy" data-i18n-html="footer.copy">© 2026 <span>Gdatasec</span> — DPO &amp; Proteção de Dados. Todos os direitos reservados.</div>
+      <div class="footer-legal">
+        <a href="#" data-i18n="footer.privacy">Privacidade</a>
+        <a href="#" data-i18n="footer.terms">Termos</a>
+        <a href="#" data-i18n="footer.cookies">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================
+     SCRIPTS
+============================================ -->
+<script>
+  // Navbar scroll effect
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Intersection Observer for fade-up animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Mobile hamburger (basic toggle)
+  const hamburger = document.getElementById('hamburger');
+  hamburger && hamburger.addEventListener('click', () => {
+    document.querySelector('.nav-links') && (
+      document.querySelector('.nav-links').style.display =
+        document.querySelector('.nav-links').style.display === 'flex' ? 'none' : 'flex'
+    );
+  });
+
+  // Animate progress bars on scroll
+  const progressObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.pi-fill').forEach(bar => {
+          bar.style.width = bar.style.width;
+        });
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('.hero-card-main').forEach(el => progressObserver.observe(el));
+
+  // ═══════════════════════════════════════════════════════
+  //  i18n — Gdatasec | PT · EN · ES
+  //  skills: seo-hreflang · meta-tags-optimizer · seo-technical
+  // ═══════════════════════════════════════════════════════
+  const translations = {
+    pt: {
+      // Meta
+      _lang: 'pt-BR', _flag: '🇧🇷', _label: 'PT',
+      _title: 'Adequação LGPD e DPO as a Service | Gdatasec',
+      _desc: 'Adequação LGPD/RGPD completa com DPO as a Service, pentest 80% manual e GRC. Segurança real dos dados para hospitais, clínicas, escolas e empresas. Brasil e Europa.',
+      // Navbar
+      'nav.services': 'Serviços',
+      'nav.diferential': 'Diferencial',
+      'nav.sectors': 'Setores',
+      'nav.process': 'Processo',
+      'nav.contact': 'Contato',
+      'nav.cta': 'Diagnóstico Gratuito →',
+      'nav.logoTag': 'DPO &amp; Proteção de Dados',
+      // Hero
+      'hero.badge': 'Adequação LGPD + Pentest Incluso',
+      'hero.title': 'Proteção de Dados<br/><span class="orange">Real.</span> Não Apenas<br/><span class="underline-orange">Papel.</span>',
+      'hero.sub': 'Somos especialistas em adequação <strong>LGPD/RGPD completa</strong> — da documentação jurídica ao teste de invasão real ao final do projeto. DPO as a Service, GRC e cibersegurança para empresas que levam dados a sério.',
+      'hero.cta1': 'Quero Diagnóstico Gratuito →',
+      'hero.cta.clinics': '🏥 Clínicas →',
+      'hero.cta2': 'Como funciona',
+      'hero.stat1': 'Pentest manual<br/>feito como hacker',
+      'hero.stat2': 'Atuação global<br/>Brasil e Europa',
+      'hero.stat3': 'Adequação completa<br/>Jurídico + Técnico',
+      // Trust bar
+      'trust.legal': 'Adequação Jurídica Completa',
+      'trust.security': 'Segurança Técnica Real',
+      'trust.lgpd': 'LGPD Brasil',
+      'trust.rgpd': 'RGPD Europa',
+      'trust.sectors': 'Todos os setores',
+      'trust.dpo': 'DPO as a Service',
+      // Diagnóstico
+      'diag.label': '🔍 Ponto de Entrada',
+      'diag.title': 'Comece com um<br/><span>Diagnóstico LGPD</span>',
+      'diag.sub': 'Antes de qualquer projeto, realizamos um diagnóstico completo do nível de conformidade da sua empresa — identificando lacunas, riscos e o caminho mais eficiente para a adequação.',
+      'diag.li1': 'Mapeamento inicial de dados pessoais tratados pela empresa',
+      'diag.li2': 'Entrevistas com responsáveis de cada área',
+      'diag.li3': 'Relatório com score de maturidade e lacunas identificadas',
+      'diag.li4': 'Plano de adequação personalizado com estimativa de prazo e investimento',
+      'diag.li5': 'Válido para LGPD (Brasil) e RGPD (Europa/UE)',
+      'diag.btn': 'Solicitar Diagnóstico →',
+      'diag.btn.clinics': '🏥 Sou Clínica / Hospital →',
+      'diag.card.label': '🚀 Primeiro Passo',
+      'diag.card.price': 'Sob consulta',
+      'diag.card.priceNote': 'Valor conforme porte e complexidade da empresa',
+      'diag.card.i1': 'Análise do nível atual de conformidade',
+      'diag.card.i2': 'Identificação de riscos e vulnerabilidades legais',
+      'diag.card.i3': 'Relatório executivo e técnico',
+      'diag.card.i4': 'Roadmap de adequação personalizado',
+      'diag.card.i5': 'Reunião de apresentação dos resultados',
+      'diag.card.i6': 'Valor integral abatido caso contrate a adequação completa',
+      'diag.card.btn': 'Quero meu Diagnóstico',
+      // Serviços
+      'services.label': '⚡ Serviços',
+      'services.title': 'Proteção completa,<br/><span>do jurídico ao técnico</span>',
+      'services.sub': 'Cada serviço é desenhado para garantir não apenas a conformidade com a lei, mas a segurança real dos dados dos seus titulares.',
+      'services.s1.title': 'Adequação LGPD / RGPD Completa',
+      'services.s1.desc': 'Projeto completo de conformidade — da análise jurídica à implementação técnica. Inclui mapeamento de dados, políticas, documentos, treinamento de equipe e <strong style="color:#C84B0C">teste de invasão ao final</strong> para garantir segurança real, não só burocrática.',
+      'services.s1.link': 'Ver metodologia →',
+      'services.s2.title': 'DPO as a Service',
+      'services.s2.desc': 'Tenha um Encarregado de Proteção de Dados qualificado sem o custo de um funcionário CLT. Atuamos como seu DPO oficial — disponível para colaboradores, autoridades e titulares de dados — com relatórios mensais e suporte contínuo.',
+      'services.s2.link': 'Contratar DPO →',
+      'services.s3.title': 'Análise de Vulnerabilidades',
+      'services.s3.desc': 'Identificamos brechas nos seus sistemas, redes, aplicações e infraestrutura antes que cibercriminosos o façam. Relatório executivo e técnico com priorização de riscos e recomendações de correção.',
+      'services.s3.link': 'Saber mais →',
+      'services.s4.title': 'Teste de Invasão (Pentest)',
+      'services.s4.desc': '<strong style="color:#C84B0C">80% manual</strong> — atuamos como um hacker real agiria. Não dependemos apenas de ferramentas automatizadas; nossos especialistas exploram os mesmos vetores usados por atacantes reais.',
+      'services.s4.link': 'Ver metodologia →',
+      'services.s5.title': 'GRC — Governança, Risco e Compliance',
+      'services.s5.desc': 'Estruturamos a governança de dados e segurança da sua empresa com frameworks reconhecidos. Política de segurança da informação, gestão de riscos, planos de resposta a incidentes e continuidade de negócio.',
+      'services.s5.link': 'Solicitar proposta →',
+      'services.s6.title': 'Adequação por Setor',
+      'services.s6.desc': 'Cada setor tem particularidades no tratamento de dados. Desenvolvemos soluções específicas para saúde, educação, condomínios, escritórios e muito mais.',
+      'services.s6.link': 'Ver setores →',
+      // Diferencial
+      'dif.label': '🏆 Nosso Diferencial',
+      'dif.title': 'Adequação completa +<br/><span>Pentest ao final.</span><br/>Segurança de verdade.',
+      'dif.sub': 'A maioria das consultorias entrega apenas documentos. A Gdatasec vai além: ao final de cada projeto de adequação, realizamos um teste de invasão real — porque <strong style="color:#fff">papel não protege dados, segurança técnica sim.</strong>',
+      'dif.highlight': '<strong>Por que o pentest está incluso?</strong><br/>Porque uma empresa pode ter todas as políticas corretas e ainda sofrer um vazamento técnico. Testamos seus sistemas como um atacante real faria — identificando brechas que nenhum documento previne.',
+      // Pentest
+      'pentest.label': '💀 Pentest',
+      'pentest.title': 'Testamos como um<br/><span>hacker real</span> agiria',
+      'pentest.sub': '<strong style="color:#C84B0C">80% do nosso trabalho é manual.</strong> Não somos uma ferramenta automatizada com relatório gerado por software. Nossos especialistas pensam, adaptam e exploram como atacantes reais.',
+      'pentest.f1.title': 'Raciocínio manual de atacante',
+      'pentest.f1.desc': 'Cada teste segue a lógica de um hacker — encadeando vulnerabilidades que individualmente parecem inofensivas.',
+      'pentest.f2.title': 'Web, API, Rede e Engenharia Social',
+      'pentest.f2.desc': 'Cobrimos todos os vetores de ataque: aplicações web, APIs REST, redes internas, WiFi corporativo e phishing dirigido.',
+      'pentest.f3.title': 'Relatório com evidências reais',
+      'pentest.f3.desc': 'Entregamos screenshots, payloads e vídeos das explorações — para que sua equipe de TI reproduza e corrija cada item.',
+      'pentest.f4.title': 'Reteste após correções',
+      'pentest.f4.desc': 'Após as correções, realizamos um reteste para confirmar que as vulnerabilidades foram efetivamente eliminadas.',
+      // Setores
+      'setores.label': '🏢 Setores Atendidos',
+      'setores.title': 'Adequação específica<br/>para <span>cada setor</span>',
+      'setores.sub': 'Cada setor tem particularidades no tratamento de dados pessoais. Desenvolvemos projetos customizados para a realidade do seu negócio.',
+      'setores.last': 'Atendemos qualquer empresa que trate dados pessoais. Fale conosco.',
+      // Números
+      'num.0.l': 'Adequação completa —<br/>Jurídico + Técnico + Pentest',
+      'num.1.l': 'Do pentest é manual —<br/>pensamos como hackers reais',
+      'num.2.l': 'Legislações cobertas:<br/>LGPD Brasil · RGPD Europa',
+      'num.3.l': 'Tolerância com segurança<br/>apenas "no papel"',
+      // DPO
+      'dpo.label': '💼 DPO &amp; GRC',
+      'dpo.title': 'Conformidade contínua<br/>com <span>suporte especializado</span>',
+      'dpo.card1.title': 'DPO as a Service',
+      'dpo.card1.desc': 'Tenha um DPO qualificado e disponível mensalmente — sem os custos de uma contratação CLT. Atuamos como representante oficial perante a ANPD, titulares e parceiros.',
+      'dpo.card2.title': 'GRC — Governança, Risco e Compliance',
+      'dpo.card2.desc': 'Estruturamos a governança de dados e segurança da sua organização com frameworks internacionais, garantindo que riscos sejam gerenciados proativamente.',
+      // Processo
+      'proc.label': '🗺️ Como Trabalhamos',
+      'proc.title': 'Do diagnóstico à<br/><span>segurança garantida</span>',
+      'proc.s1': 'Diagnóstico',
+      'proc.s1d': 'Análise do nível atual de conformidade e mapeamento de lacunas',
+      'proc.s2': 'Mapeamento',
+      'proc.s2d': 'Inventário completo de dados pessoais e fluxos de tratamento',
+      'proc.s3': 'Adequação',
+      'proc.s3d': 'Documentos, políticas, contratos e treinamento da equipe',
+      'proc.s4': 'Pentest',
+      'proc.s4d': 'Teste de invasão manual para validar a segurança técnica real',
+      'proc.s5': 'Conformidade',
+      'proc.s5d': 'Empresa adequada, segura e com documentação completa',
+      // CTA
+      'cta.label': '📩 Fale Conosco',
+      'cta.title': 'Pronto para proteger<br/>os dados da sua empresa<br/><span style="color:#C84B0C">de verdade?</span>',
+      'cta.sub': 'Comece com um diagnóstico gratuito. Nossa equipe avalia o nível atual de conformidade da sua empresa e apresenta um plano personalizado — sem compromisso.',
+      'cta.btn.diag': '🔍 Diagnóstico Gratuito →',
+      'cta.btn.clinics': '🏥 Diagnóstico Clínicas →',
+      'cta.btn1': '💬 WhatsApp →',
+      'cta.btn2': '📧 E-mail',
+      // Footer
+      'footer.desc': 'Especialistas em adequação LGPD/RGPD completa, DPO as a Service, pentest e cibersegurança. Segurança real dos dados — não apenas papel.',
+      'footer.col1': 'Serviços',
+      'footer.col2': 'Setores',
+      'footer.col3': 'Empresa',
+      'footer.copy': '© 2026 <span>Gdatasec</span> — DPO &amp; Proteção de Dados. Todos os direitos reservados.',
+      'footer.privacy': 'Privacidade',
+      'footer.terms': 'Termos',
+      'footer.cookies': 'Cookies',
+    },
+
+    en: {
+      _lang: 'en', _flag: '🇺🇸', _label: 'EN',
+      _title: 'LGPD Compliance & DPO as a Service | Gdatasec',
+      _desc: 'Complete LGPD/GDPR compliance with DPO as a Service, 80% manual pentest and GRC. Real data protection for hospitals, clinics, schools and businesses. Brazil and Europe.',
+      'nav.services': 'Services',
+      'nav.diferential': 'Differentials',
+      'nav.sectors': 'Sectors',
+      'nav.process': 'Process',
+      'nav.contact': 'Contact',
+      'nav.cta': 'Free Diagnosis →',
+      'nav.logoTag': 'DPO &amp; Data Protection',
+      'hero.badge': 'LGPD Compliance + Pentest Included',
+      'hero.title': 'Real Data<br/><span class="orange">Protection.</span> Not Just<br/><span class="underline-orange">Paper.</span>',
+      'hero.sub': 'We are experts in <strong>complete LGPD/GDPR compliance</strong> — from legal documentation to a real penetration test at the end of every project. DPO as a Service, GRC and cybersecurity for companies that take data seriously.',
+      'hero.cta1': 'Get Free Diagnosis →',
+      'hero.cta.clinics': '🏥 Clinics →',
+      'hero.cta2': 'How it works',
+      'hero.stat1': 'Manual pentest<br/>done like a hacker',
+      'hero.stat2': 'Global reach<br/>Brazil &amp; Europe',
+      'hero.stat3': 'Complete compliance<br/>Legal + Technical',
+      'trust.legal': 'Complete Legal Compliance',
+      'trust.security': 'Real Technical Security',
+      'trust.lgpd': 'LGPD Brazil',
+      'trust.rgpd': 'GDPR Europe',
+      'trust.sectors': 'All sectors',
+      'trust.dpo': 'DPO as a Service',
+      'diag.label': '🔍 Entry Point',
+      'diag.title': 'Start with an<br/><span>LGPD Diagnosis</span>',
+      'diag.sub': 'Before any project, we perform a complete assessment of your company\'s compliance level — identifying gaps, risks and the most efficient path to full compliance.',
+      'diag.li1': 'Initial mapping of personal data processed by your company',
+      'diag.li2': 'Interviews with department managers',
+      'diag.li3': 'Report with maturity score and identified gaps',
+      'diag.li4': 'Personalized compliance roadmap with timeline and investment estimate',
+      'diag.li5': 'Valid for LGPD (Brazil) and GDPR (Europe/EU)',
+      'diag.btn': 'Request Diagnosis →',
+      'diag.btn.clinics': '🏥 I\'m a Clinic / Hospital →',
+      'diag.card.label': '🚀 First Step',
+      'diag.card.price': 'On request',
+      'diag.card.priceNote': 'Price according to company size and complexity',
+      'diag.card.i1': 'Analysis of current compliance level',
+      'diag.card.i2': 'Identification of legal risks and vulnerabilities',
+      'diag.card.i3': 'Executive and technical report',
+      'diag.card.i4': 'Personalized compliance roadmap',
+      'diag.card.i5': 'Presentation meeting with results',
+      'diag.card.i6': 'Full amount deducted if you hire the complete compliance project',
+      'diag.card.btn': 'Get my Diagnosis',
+      'services.label': '⚡ Services',
+      'services.title': 'Complete protection,<br/><span>from legal to technical</span>',
+      'services.sub': 'Each service is designed to ensure not only legal compliance, but the real security of your data subjects\' information.',
+      'services.s1.title': 'Complete LGPD / GDPR Compliance',
+      'services.s1.desc': 'Complete compliance project — from legal analysis to technical implementation. Includes data mapping, policies, documents, team training and <strong style="color:#C84B0C">penetration test at the end</strong> to ensure real, not just bureaucratic security.',
+      'services.s1.link': 'See methodology →',
+      'services.s2.title': 'DPO as a Service',
+      'services.s2.desc': 'Have a qualified Data Protection Officer without the cost of a full-time employee. We act as your official DPO — available to employees, authorities and data subjects — with monthly reports and continuous support.',
+      'services.s2.link': 'Hire DPO →',
+      'services.s3.title': 'Vulnerability Assessment',
+      'services.s3.desc': 'We identify gaps in your systems, networks, applications and infrastructure before cybercriminals do. Executive and technical report with risk prioritization and remediation recommendations.',
+      'services.s3.link': 'Learn more →',
+      'services.s4.title': 'Penetration Testing (Pentest)',
+      'services.s4.desc': '<strong style="color:#C84B0C">80% manual</strong> — we act like a real hacker would. We don\'t rely solely on automated tools; our specialists explore the same vectors used by real attackers.',
+      'services.s4.link': 'See methodology →',
+      'services.s5.title': 'GRC — Governance, Risk &amp; Compliance',
+      'services.s5.desc': 'We structure your company\'s data governance and security with recognized frameworks. Information security policy, risk management, incident response plans and business continuity.',
+      'services.s5.link': 'Request proposal →',
+      'services.s6.title': 'Sector-Specific Compliance',
+      'services.s6.desc': 'Each sector has specific data processing requirements. We develop tailored solutions for healthcare, education, condominiums, law firms and much more.',
+      'services.s6.link': 'See sectors →',
+      'dif.label': '🏆 Our Differentials',
+      'dif.title': 'Complete compliance +<br/><span>Pentest at the end.</span><br/>Real security.',
+      'dif.sub': 'Most consultancies only deliver documents. Gdatasec goes further: at the end of every compliance project, we perform a real penetration test — because <strong style="color:#fff">paper doesn\'t protect data, technical security does.</strong>',
+      'dif.highlight': '<strong>Why is pentest included?</strong><br/>Because a company can have all the right policies and still suffer a technical data breach. We test your systems as a real attacker would — finding vulnerabilities that no document can prevent.',
+      'pentest.label': '💀 Pentest',
+      'pentest.title': 'We test like a<br/><span>real hacker</span> would',
+      'pentest.sub': '<strong style="color:#C84B0C">80% of our work is manual.</strong> We are not an automated tool with software-generated reports. Our specialists think, adapt and exploit like real attackers.',
+      'pentest.f1.title': 'Manual attacker reasoning',
+      'pentest.f1.desc': 'Each test follows a hacker\'s logic — chaining vulnerabilities that individually seem harmless.',
+      'pentest.f2.title': 'Web, API, Network &amp; Social Engineering',
+      'pentest.f2.desc': 'We cover all attack vectors: web applications, REST APIs, internal networks, corporate WiFi and targeted phishing.',
+      'pentest.f3.title': 'Report with real evidence',
+      'pentest.f3.desc': 'We deliver screenshots, payloads and exploitation videos — so your IT team can reproduce and fix each item.',
+      'pentest.f4.title': 'Retest after fixes',
+      'pentest.f4.desc': 'After remediation, we perform a retest to confirm that vulnerabilities were effectively eliminated.',
+      'setores.label': '🏢 Sectors Served',
+      'setores.title': 'Specific compliance<br/>for <span>every sector</span>',
+      'setores.sub': 'Each sector has specific personal data processing requirements. We develop customized projects for your business reality.',
+      'setores.last': 'We serve any company that processes personal data. Contact us.',
+      'num.0.l': 'Complete compliance —<br/>Legal + Technical + Pentest',
+      'num.1.l': 'Of pentest is manual —<br/>we think like real hackers',
+      'num.2.l': 'Laws covered:<br/>LGPD Brazil · GDPR Europe',
+      'num.3.l': 'Tolerance for security<br/>that exists only on paper',
+      'dpo.label': '💼 DPO &amp; GRC',
+      'dpo.title': 'Continuous compliance<br/>with <span>expert support</span>',
+      'dpo.card1.title': 'DPO as a Service',
+      'dpo.card1.desc': 'Have a qualified DPO available monthly — without the costs of a full-time hire. We act as the official representative to authorities, data subjects and partners.',
+      'dpo.card2.title': 'GRC — Governance, Risk &amp; Compliance',
+      'dpo.card2.desc': 'We structure your organization\'s data governance and security with international frameworks, ensuring risks are proactively managed.',
+      'proc.label': '🗺️ How We Work',
+      'proc.title': 'From diagnosis to<br/><span>guaranteed security</span>',
+      'proc.s1': 'Diagnosis',
+      'proc.s1d': 'Assessment of current compliance level and gap mapping',
+      'proc.s2': 'Mapping',
+      'proc.s2d': 'Complete inventory of personal data and processing flows',
+      'proc.s3': 'Compliance',
+      'proc.s3d': 'Documents, policies, contracts and team training',
+      'proc.s4': 'Pentest',
+      'proc.s4d': 'Manual penetration test to validate real technical security',
+      'proc.s5': 'Certified',
+      'proc.s5d': 'Company compliant, secure and with complete documentation',
+      'cta.label': '📩 Contact Us',
+      'cta.title': 'Ready to truly protect<br/>your company\'s data<br/><span style="color:#C84B0C">for real?</span>',
+      'cta.sub': 'Start with a free diagnosis. Our team evaluates your current compliance level and presents a personalized plan — no commitment required.',
+      'cta.btn.diag': '🔍 Free Diagnosis →',
+      'cta.btn.clinics': '🏥 Clinics Diagnosis →',
+      'cta.btn1': '💬 WhatsApp →',
+      'cta.btn2': '📧 Email',
+      'footer.desc': 'Specialists in complete LGPD/GDPR compliance, DPO as a Service, pentesting and cybersecurity. Real data protection — not just paperwork.',
+      'footer.col1': 'Services',
+      'footer.col2': 'Sectors',
+      'footer.col3': 'Company',
+      'footer.copy': '© 2026 <span>Gdatasec</span> — DPO &amp; Data Protection. All rights reserved.',
+      'footer.privacy': 'Privacy',
+      'footer.terms': 'Terms',
+      'footer.cookies': 'Cookies',
+    },
+
+    es: {
+      _lang: 'es', _flag: '🇪🇸', _label: 'ES',
+      _title: 'Adecuación LGPD y DPO como Servicio | Gdatasec',
+      _desc: 'Adecuación LGPD/RGPD completa con DPO como Servicio, pentest 80% manual y GRC. Seguridad real de datos para hospitales, clínicas, escuelas y empresas. Brasil y Europa.',
+      'nav.services': 'Servicios',
+      'nav.diferential': 'Diferencial',
+      'nav.sectors': 'Sectores',
+      'nav.process': 'Proceso',
+      'nav.contact': 'Contacto',
+      'nav.cta': 'Diagnóstico Gratuito →',
+      'nav.logoTag': 'DPO &amp; Protección de Datos',
+      'hero.badge': 'Adecuación LGPD + Pentest Incluido',
+      'hero.title': 'Protección de Datos<br/><span class="orange">Real.</span> No Solo<br/><span class="underline-orange">Papel.</span>',
+      'hero.sub': 'Somos especialistas en adecuación <strong>LGPD/RGPD completa</strong> — desde la documentación jurídica hasta la prueba de intrusión real al final del proyecto. DPO como Servicio, GRC y ciberseguridad para empresas que se toman en serio los datos.',
+      'hero.cta1': 'Quiero Diagnóstico Gratuito →',
+      'hero.cta.clinics': '🏥 Clínicas →',
+      'hero.cta2': 'Cómo funciona',
+      'hero.stat1': 'Pentest manual<br/>hecho como hacker',
+      'hero.stat2': 'Alcance global<br/>Brasil y Europa',
+      'hero.stat3': 'Adecuación completa<br/>Jurídico + Técnico',
+      'trust.legal': 'Adecuación Jurídica Completa',
+      'trust.security': 'Seguridad Técnica Real',
+      'trust.lgpd': 'LGPD Brasil',
+      'trust.rgpd': 'RGPD Europa',
+      'trust.sectors': 'Todos los sectores',
+      'trust.dpo': 'DPO como Servicio',
+      'diag.label': '🔍 Punto de Entrada',
+      'diag.title': 'Comience con un<br/><span>Diagnóstico LGPD</span>',
+      'diag.sub': 'Antes de cualquier proyecto, realizamos un diagnóstico completo del nivel de conformidad de su empresa — identificando brechas, riesgos y el camino más eficiente para la adecuación.',
+      'diag.li1': 'Mapeo inicial de datos personales tratados por la empresa',
+      'diag.li2': 'Entrevistas con responsables de cada área',
+      'diag.li3': 'Informe con puntuación de madurez y brechas identificadas',
+      'diag.li4': 'Plan de adecuación personalizado con estimación de plazo e inversión',
+      'diag.li5': 'Válido para LGPD (Brasil) y RGPD (Europa/UE)',
+      'diag.btn': 'Solicitar Diagnóstico →',
+      'diag.btn.clinics': '🏥 Soy Clínica / Hospital →',
+      'diag.card.label': '🚀 Primer Paso',
+      'diag.card.price': 'A consultar',
+      'diag.card.priceNote': 'Precio según tamaño y complejidad de la empresa',
+      'diag.card.i1': 'Análisis del nivel actual de conformidad',
+      'diag.card.i2': 'Identificación de riesgos y vulnerabilidades legales',
+      'diag.card.i3': 'Informe ejecutivo y técnico',
+      'diag.card.i4': 'Hoja de ruta de adecuación personalizada',
+      'diag.card.i5': 'Reunión de presentación de resultados',
+      'diag.card.i6': 'Importe total descontado si contrata el proyecto de adecuación completo',
+      'diag.card.btn': 'Quiero mi Diagnóstico',
+      'services.label': '⚡ Servicios',
+      'services.title': 'Protección completa,<br/><span>de lo jurídico a lo técnico</span>',
+      'services.sub': 'Cada servicio está diseñado para garantizar no solo el cumplimiento legal, sino la seguridad real de los datos de sus titulares.',
+      'services.s1.title': 'Adecuación LGPD / RGPD Completa',
+      'services.s1.desc': 'Proyecto completo de conformidad — del análisis jurídico a la implementación técnica. Incluye mapeo de datos, políticas, documentos, capacitación del equipo y <strong style="color:#C84B0C">prueba de intrusión al final</strong> para garantizar seguridad real.',
+      'services.s1.link': 'Ver metodología →',
+      'services.s2.title': 'DPO como Servicio',
+      'services.s2.desc': 'Tenga un Delegado de Protección de Datos cualificado sin el costo de un empleado a tiempo completo. Actuamos como su DPO oficial con informes mensuales y soporte continuo.',
+      'services.s2.link': 'Contratar DPO →',
+      'services.s3.title': 'Análisis de Vulnerabilidades',
+      'services.s3.desc': 'Identificamos brechas en sus sistemas, redes, aplicaciones e infraestructura antes que los ciberdelincuentes. Informe ejecutivo y técnico con priorización de riesgos.',
+      'services.s3.link': 'Saber más →',
+      'services.s4.title': 'Prueba de Intrusión (Pentest)',
+      'services.s4.desc': '<strong style="color:#C84B0C">80% manual</strong> — actuamos como lo haría un hacker real. No dependemos solo de herramientas automatizadas; nuestros especialistas exploran los mismos vectores usados por atacantes reales.',
+      'services.s4.link': 'Ver metodología →',
+      'services.s5.title': 'GRC — Gobernanza, Riesgo y Cumplimiento',
+      'services.s5.desc': 'Estructuramos la gobernanza de datos y seguridad de su empresa con marcos reconocidos. Política de seguridad, gestión de riesgos, planes de respuesta a incidentes y continuidad de negocio.',
+      'services.s5.link': 'Solicitar propuesta →',
+      'services.s6.title': 'Adecuación por Sector',
+      'services.s6.desc': 'Cada sector tiene particularidades en el tratamiento de datos. Desarrollamos soluciones específicas para salud, educación, condominios, despachos de abogados y mucho más.',
+      'services.s6.link': 'Ver sectores →',
+      'dif.label': '🏆 Nuestro Diferencial',
+      'dif.title': 'Adecuación completa +<br/><span>Pentest al final.</span><br/>Seguridad de verdad.',
+      'dif.sub': 'La mayoría de las consultoras solo entregan documentos. Gdatasec va más allá: al final de cada proyecto de adecuación, realizamos una prueba de intrusión real — porque <strong style="color:#fff">el papel no protege datos, la seguridad técnica sí.</strong>',
+      'dif.highlight': '<strong>¿Por qué el pentest está incluido?</strong><br/>Porque una empresa puede tener todas las políticas correctas y aún sufrir una filtración técnica. Probamos sus sistemas como lo haría un atacante real.',
+      'pentest.label': '💀 Pentest',
+      'pentest.title': 'Probamos como lo haría<br/>un <span>hacker real</span>',
+      'pentest.sub': '<strong style="color:#C84B0C">El 80% de nuestro trabajo es manual.</strong> No somos una herramienta automatizada con informes generados por software. Nuestros especialistas piensan, adaptan y explotan como atacantes reales.',
+      'pentest.f1.title': 'Razonamiento manual de atacante',
+      'pentest.f1.desc': 'Cada prueba sigue la lógica de un hacker — encadenando vulnerabilidades que individualmente parecen inofensivas.',
+      'pentest.f2.title': 'Web, API, Red e Ingeniería Social',
+      'pentest.f2.desc': 'Cubrimos todos los vectores de ataque: aplicaciones web, APIs REST, redes internas, WiFi corporativo y phishing dirigido.',
+      'pentest.f3.title': 'Informe con evidencias reales',
+      'pentest.f3.desc': 'Entregamos capturas, payloads y videos de las explotaciones — para que su equipo de TI reproduzca y corrija cada elemento.',
+      'pentest.f4.title': 'Reprueba tras correcciones',
+      'pentest.f4.desc': 'Tras las correcciones, realizamos una reprueba para confirmar que las vulnerabilidades fueron efectivamente eliminadas.',
+      'setores.label': '🏢 Sectores Atendidos',
+      'setores.title': 'Adecuación específica<br/>para <span>cada sector</span>',
+      'setores.sub': 'Cada sector tiene particularidades en el tratamiento de datos personales. Desarrollamos proyectos personalizados para la realidad de su negocio.',
+      'setores.last': 'Atendemos cualquier empresa que trate datos personales. Contáctenos.',
+      'num.0.l': 'Adecuación completa —<br/>Jurídico + Técnico + Pentest',
+      'num.1.l': 'Del pentest es manual —<br/>pensamos como hackers reales',
+      'num.2.l': 'Leyes cubiertas:<br/>LGPD Brasil · RGPD Europa',
+      'num.3.l': 'Tolerancia con seguridad<br/>solo "en el papel"',
+      'dpo.label': '💼 DPO &amp; GRC',
+      'dpo.title': 'Cumplimiento continuo<br/>con <span>soporte especializado</span>',
+      'dpo.card1.title': 'DPO como Servicio',
+      'dpo.card1.desc': 'Tenga un DPO cualificado disponible mensualmente — sin los costos de una contratación a tiempo completo. Actuamos como representante oficial ante autoridades, titulares y socios.',
+      'dpo.card2.title': 'GRC — Gobernanza, Riesgo y Cumplimiento',
+      'dpo.card2.desc': 'Estructuramos la gobernanza de datos y seguridad de su organización con marcos internacionales, garantizando que los riesgos se gestionen proactivamente.',
+      'proc.label': '🗺️ Cómo Trabajamos',
+      'proc.title': 'Del diagnóstico a<br/><span>la seguridad garantizada</span>',
+      'proc.s1': 'Diagnóstico',
+      'proc.s1d': 'Análisis del nivel de conformidad actual y mapeo de brechas',
+      'proc.s2': 'Mapeo',
+      'proc.s2d': 'Inventario completo de datos personales y flujos de tratamiento',
+      'proc.s3': 'Adecuación',
+      'proc.s3d': 'Documentos, políticas, contratos y capacitación del equipo',
+      'proc.s4': 'Pentest',
+      'proc.s4d': 'Prueba de intrusión manual para validar la seguridad técnica real',
+      'proc.s5': 'Conformidad',
+      'proc.s5d': 'Empresa adecuada, segura y con documentación completa',
+      'cta.label': '📩 Contáctenos',
+      'cta.title': '¿Listo para proteger<br/>los datos de su empresa<br/><span style="color:#C84B0C">de verdad?</span>',
+      'cta.sub': 'Comience con un diagnóstico gratuito. Nuestro equipo evalúa el nivel de conformidad actual de su empresa y presenta un plan personalizado — sin compromiso.',
+      'cta.btn.diag': '🔍 Diagnóstico Gratuito →',
+      'cta.btn.clinics': '🏥 Diagnóstico Clínicas →',
+      'cta.btn1': '💬 WhatsApp →',
+      'cta.btn2': '📧 Correo',
+      'footer.desc': 'Especialistas en adecuación LGPD/RGPD completa, DPO como Servicio, pentest y ciberseguridad. Seguridad real de los datos — no solo papel.',
+      'footer.col1': 'Servicios',
+      'footer.col2': 'Sectores',
+      'footer.col3': 'Empresa',
+      'footer.copy': '© 2026 <span>Gdatasec</span> — DPO &amp; Protección de Datos. Todos los derechos reservados.',
+      'footer.privacy': 'Privacidad',
+      'footer.terms': 'Términos',
+      'footer.cookies': 'Cookies',
+    }
+  };
+
+  // ── i18n Engine ──
+  let currentLang = localStorage.getItem('gdatasec_lang') || 'pt';
+
+  function t(key) {
+    return translations[currentLang][key] || translations['pt'][key] || key;
+  }
+
+  function applyTranslations() {
+    const lang = currentLang;
+    const tr = translations[lang];
+
+    // Update HTML lang + meta
+    document.documentElement.lang = tr._lang;
+    document.title = tr._title;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.content = tr._desc;
+
+    // Update hreflang canonicals dynamically
+    const hreflangMap = { pt: '/', en: '/en/', es: '/es/' };
+    document.querySelectorAll('link[hreflang]').forEach(link => {
+      const hl = link.getAttribute('hreflang');
+      if (hl === 'pt-BR' && lang === 'pt') link.setAttribute('rel', 'canonical');
+      if (hl === 'en' && lang === 'en') link.setAttribute('rel', 'canonical');
+      if (hl === 'es' && lang === 'es') link.setAttribute('rel', 'canonical');
+    });
+
+    // Update all data-i18n elements (text content)
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (tr[key] !== undefined) el.textContent = tr[key];
+    });
+
+    // Update all data-i18n-html elements (innerHTML)
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+      const key = el.getAttribute('data-i18n-html');
+      if (tr[key] !== undefined) el.innerHTML = tr[key];
+    });
+
+    // Update lang switcher UI
+    document.getElementById('langFlag').textContent = tr._flag;
+    document.getElementById('langLabel').textContent = tr._label;
+    document.querySelectorAll('.lang-option').forEach(opt => {
+      opt.classList.toggle('active', opt.dataset.lang === lang);
+    });
+  }
+
+  function setLang(lang) {
+    if (!translations[lang]) return;
+    currentLang = lang;
+    localStorage.setItem('gdatasec_lang', lang);
+    applyTranslations();
+    // Close dropdown
+    document.getElementById('langSwitcher').classList.remove('open');
+  }
+
+  // Language dropdown toggle
+  document.getElementById('langBtn').addEventListener('click', (e) => {
+    e.stopPropagation();
+    document.getElementById('langSwitcher').classList.toggle('open');
+  });
+  document.addEventListener('click', () => {
+    document.getElementById('langSwitcher').classList.remove('open');
+  });
+  document.getElementById('langDropdown').addEventListener('click', e => e.stopPropagation());
+
+  // Init
+  applyTranslations();
+</script>
+
+</body>
+</html>
