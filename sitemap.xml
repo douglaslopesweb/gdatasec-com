@@ -4,10 +4,8 @@
   <url>
     <loc>https://gdatasec.com/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gdatasec.com/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://gdatasec.com/pt-pt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gdatasec.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://gdatasec.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gdatasec.com/"/>
+    <!-- pt-PT, en, es — commented out until those pages exist -->
     <priority>1.0</priority>
   </url>
 </urlset>
